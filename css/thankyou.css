@@ -1,0 +1,165 @@
+.thankyou-container {
+  width: 100%;
+  max-width: 100%;
+  min-height: 550px;
+  margin: 0 auto;
+  padding-top: 45px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* sucess */
+
+.success-icon {
+  width: 36px;
+  height: 36px;
+  border: 1.5px solid #102b49;
+  border-radius: 11px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  margin-bottom: 18px;
+}
+
+.success-icon span {
+  font-size: 22px;
+}
+
+/* thank you */
+
+.thankyou-message {
+  width: 100%;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.thankyou-message h1 {
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 10px;
+}
+
+.thankyou-message p {
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+/* ORDER INFORMATION */
+
+.order-information {
+  width: 100%;
+  margin-top: 35px;
+  padding: 20px 12px;
+  background-color: #f2efed;
+
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  text-align: center;
+}
+
+.order-number,
+.delivery-information {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+}
+
+.order-number {
+  border-right: 1px solid #777;
+  padding-right: 10px;
+}
+
+.delivery-information {
+  padding-left: 10px;
+}
+
+.order-information p {
+  font-size: 10px;
+}
+
+.order-information span {
+  font-size: 13px;
+}
+
+.thankyou-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.continue-shopping {
+  width: 165px;
+  height: 35px;
+  background-color: #102b49;
+  color: white;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  font-size: 11px;
+}
+
+.see-order {
+  font-size: 13px;
+  text-decoration: underline;
+  color: #111;
+}
+
+/* desktop */
+
+@media (min-width: 768px) {
+  .thankyou-container {
+    max-width: 700px;
+    min-height: 650px;
+    padding-top: 70px;
+  }
+
+  .success-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .thankyou-message {
+    max-width: 550px;
+  }
+
+  .thankyou-message h1 {
+    font-size: 32px;
+  }
+
+  .thankyou-message p {
+    font-size: 14px;
+  }
+
+  .order-information {
+    max-width: 600px;
+    padding: 25px;
+  }
+
+  .order-information p {
+    font-size: 12px;
+  }
+
+  .order-information span {
+    font-size: 15px;
+  }
+
+  .continue-shopping {
+    width: 200px;
+    height: 42px;
+    font-size: 13px;
+  }
+
+  .see-order {
+    font-size: 15px;
+  }
+}

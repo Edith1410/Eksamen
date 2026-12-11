@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FRAGMA | Cart</title>
+
+    <link rel="stylesheet" href="../css/checkout.css" />
+  </head>
+  <body>
+    <main class="checkout-container">
+      <section class="cart section">
+        <h2>CART</h2>
+
+        <div class="cart-total">
+          <span></span>
+          <p id="cart-total-top">0 DKK</p>
+        </div>
+
+        <!-- produkt container -->
+
+        <div id="cart-items">
+          <!-- js indsætter produkt her -->
+        </div>
+      </section>
+
+      <section class="addon-section">
+        <h2>ADD ON SERVICES</h2>
+
+        <div class="addon-section">
+          <p>GIFT WRAPPING (FROM 29 DKK)</p>
+          <button id="gift-wrapping">ADD</button>
+        </div>
+      </section>
+
+      <!-- ordreoversigt -->
+
+      <section class="order-section">
+        <h2>YOUR ORDER</h2>
+
+        <div class="order-line">
+          <span>SUBTOTAL</span>
+
+          <span id="subtotal">0 DKK</span>
+        </div>
+
+        <div class="order-line">
+          <span>DELIVERY</span>
+
+          <span>FREE</span>
+        </div>
+
+        <div class="order-line">
+          <strong>TOTAL</strong>
+
+          <strong id="total">0 DKK</strong>
+        </div>
+      </section>
+
+      <!-- betal -->
+
+      <selection class="payment-section">
+        <button class="pay-button">PAY NOW</button>
+
+        <p>OR</p>
+
+        <button class="apple-pay">Apple pay</button>
+      </selection>
+    </main>
+
+    <script src="js/cart.js"></script>
+  </body>
+</html>
