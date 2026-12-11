@@ -1,0 +1,439 @@
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    background-color: #FAF9F6;
+    overflow-x: hidden;
+    font-family: Arial, sans-serif;
+    color: #000000;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+
+/* ========================================
+   FÆLLES TYPOGRAFI
+======================================== */
+
+/* H1 – HOVEDOVERSKRIFTER */
+
+h1 {
+    font-size: 28px;
+    font-weight: 400;
+    line-height: 1.3;
+    margin: 0 0 30px;
+}
+
+/* H2 – UNDEROVERSKRIFTER */
+
+h2 {
+    font-size: 22px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 0 0 20px;
+}
+
+/* H3 – MINDRE OVERSKRIFTER */
+
+h3 {
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.4;
+    margin: 0 0 20px;
+}
+
+/* PARAGRAFFER */
+
+p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.6;
+    margin: 0 0 15px;
+}
+
+
+/* ========================================
+   STICKY HEADER
+======================================== */
+
+.main-header {
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+    background-color: #F4F1EE;
+}
+
+.navigation {
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch;
+    width: 100%;
+    min-height: 60px;
+    background-color: #F4F1EE;
+}
+
+/* NAVIGATION LINKS */
+
+.nav-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex: 1;
+    min-width: 0;
+    min-height: 60px;
+    padding: 10px 5px;
+    color: #0B294B;
+    background-color: transparent;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 600;
+    text-align: center;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* AKTIVT MENU LINK */
+
+.navigation a.active {
+    background-color: #102A46;
+    color: #FFFFFF;
+}
+
+
+/* ========================================
+   SCROLL OFFSET
+======================================== */
+
+#founder,
+#fragma,
+#inspiration {
+    scroll-margin-top: 60px;
+}
+
+
+/* ========================================
+   WHO ARE WE
+======================================== */
+
+.aboutus {
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+
+/* ØVERSTE BILLEDER – ORIGINALE PROPORTIONER */
+
+.about-images {
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin: 30px auto 0;
+}
+
+.about-images img {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 0;
+    height: auto;
+    object-fit: contain;
+}
+
+
+/* ABOUT US TEKST */
+
+.aboutustekst {
+    width: 100%;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 60px 0 0;
+    text-align: center;
+}
+
+
+/* ========================================
+   WHAT IS FRAGMA
+======================================== */
+
+.whatisfragma {
+    width: 100%;
+    max-width: 740px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+.whatisfragma1 {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+}
+
+/* Kun H2 og paragraffer venstrestilles */
+.whatisfragma1 h2,
+.whatisfragma1 p {
+    text-align: left;
+}
+
+/* ========================================
+   FRAGMA BILLEDER – KVADRATER
+======================================== */
+
+.fragmaimages {
+    width: 100%;
+    padding: 0 20px 60px;
+}
+
+.fragmaimg {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 10px;
+    width: 100%;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.fragmaimg img {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 0;
+    aspect-ratio: 1 / 1;
+    height: auto;
+    object-fit: cover;
+}
+
+
+/* ========================================
+   OUR INSPIRATION
+======================================== */
+
+.inspiration {
+    width: 100%;
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
+
+
+/* DE TRE AFSNIT */
+
+.the-man,
+.the-unknown,
+.behind-products {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto 50px;
+}
+
+/* TEKSTERNE UNDER BILLEDERNE */
+
+.the-man h3,
+.the-man p,
+.the-unknown h3,
+.the-unknown p,
+.behind-products h3,
+.behind-products p {
+    width: 100%;
+    max-width: 550px;
+    text-align: left;
+}
+
+
+/* INSPIRATION BILLEDER */
+
+.the-man img,
+.the-unknown img,
+.behind-products img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+
+/* ========================================
+   TABLET
+======================================== */
+
+@media (min-width: 700px) {
+
+    /* HEADER */
+
+    .navigation {
+        min-height: 65px;
+    }
+
+    .nav-link {
+        min-height: 65px;
+        font-size: 15px;
+        padding: 10px 15px;
+    }
+
+    #founder,
+    #fragma,
+    #inspiration {
+        scroll-margin-top: 65px;
+    }
+
+
+    /* TYPOGRAFI */
+
+    h1 {
+        font-size: 32px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+
+    /* FOUNDER */
+
+    .aboutus {
+        padding: 80px 30px;
+    }
+
+    .about-images,
+    .fragmaimg {
+        gap: 20px;
+        max-width: 550px;
+    }
+
+    .aboutustekst {
+        padding-top: 80px;
+    }
+
+
+    /* FRAGMA */
+
+    .whatisfragma {
+        padding: 80px 30px;
+    }
+
+    .fragmaimages {
+        padding-bottom: 80px;
+    }
+
+
+    /* INSPIRATION */
+
+    .inspiration {
+        padding: 80px 30px;
+    }
+
+    .the-man,
+    .the-unknown,
+    .behind-products {
+        margin-bottom: 70px;
+    }
+}
+
+
+/* ========================================
+   DESKTOP
+======================================== */
+
+@media (min-width: 1024px) {
+
+    /* HEADER */
+
+    .navigation {
+        min-height: 45px;
+    }
+
+    .nav-link {
+        min-height: 45px;
+        font-size: 12px;
+    }
+
+    #founder,
+    #fragma,
+    #inspiration {
+        scroll-margin-top: 45px;
+    }
+
+
+    /* TYPOGRAFI */
+
+    h1 {
+        font-size: 36px;
+    }
+
+
+    /* FOUNDER */
+
+    .aboutus {
+        padding: 100px 20px;
+    }
+
+    .about-images,
+    .fragmaimg {
+        gap: 25px;
+        max-width: 650px;
+    }
+
+    .aboutustekst {
+        padding-top: 100px;
+    }
+
+
+    /* FRAGMA */
+
+    .whatisfragma {
+        padding: 100px 20px;
+    }
+
+    .fragmaimages {
+        padding-bottom: 100px;
+    }
+
+
+    /* INSPIRATION */
+
+    .inspiration {
+        padding: 100px 20px;
+    }
+
+    .the-man,
+    .the-unknown,
+    .behind-products {
+        max-width: 600px;
+        margin-bottom: 90px;
+    }
+
+    .the-man img,
+    .the-unknown img,
+    .behind-products img {
+        max-width: 550px;
+    }
+}
+
+ /* video sektion på about */
+
+.fragma-video {
+    width: 100%;
+    max-width: 550px;
+    margin: 0 auto;
+    padding: 60px 20px;
+    text-align: center;
+}
