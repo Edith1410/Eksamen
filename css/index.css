@@ -1,20 +1,139 @@
-.herobillede {
-  width: 100%;
-}
+@media (max-width: 800px) {
+  body {
+    margin: 0;
+  }
 
-.carousel {
-  width: 100%;
-  overflow-y: hidden;
-  overflow-x: auto;
-}
+  h1,
+  h2 {
+    text-align: center;
+    font-size: 20px;
+  }
 
-.carousel-track {
-  display: flex;
-  gap: 20px;
-}
+  /* screen reader text */
+  .sr-only {
+    position: absolute;
+    left: -9999px;
+  }
 
-.carousel img {
-  width: 100%;
-  height: 500px;
-  object-fit: cover;
+  .menu-button {
+    font-size: 1.8rem;
+    background: none;
+    border: none;
+    cursor: pointer;
+    padding: 10px;
+    color: #0b294b;
+  }
+
+  /* dialog */
+  .menu {
+    border: none;
+    padding: 2rem;
+    width: 250px;
+    height: 100vh;
+    margin: 0;
+  }
+
+  /* backdrop */
+  .menu::backdrop {
+    background: rgba(0, 0, 0, 0.4);
+  }
+
+  .menu ul {
+    list-style: none;
+    padding: 0;
+  }
+
+  .menu a {
+    display: block;
+    padding: 10px 0;
+    text-decoration: none;
+    color: #0b294b;
+  }
+
+  .menu ul :hover {
+  }
+
+  .close-button {
+    background: none;
+    border: none;
+    font-size: 1.5rem;
+    cursor: pointer;
+    color: #0b294b;
+  }
+
+  /* HERO */
+
+  .hero {
+    position: relative;
+    width: 100%;
+  }
+
+  .hero img {
+    width: 100%;
+  }
+
+  .herotekst {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* knap */
+  .explore {
+    display: block;
+    margin: 0 auto;
+
+    font-size: 10px;
+
+    background-color: #0b294b;
+    color: white;
+    border: none;
+    padding: 10px;
+  }
+
+  .Read-more {
+    background-color: #0b294b;
+    color: white;
+    border: none;
+
+    font-size: 10px;
+    padding: 10px;
+  }
+
+  .gift {
+    width: 100%;
+    height: 200px;
+  }
+
+  /* KARUSEL */
+  .carousel {
+    width: 100%;
+    overflow-y: hidden;
+    overflow-x: auto;
+  }
+
+  .carousel-track {
+    display: flex;
+    gap: 20px;
+  }
+
+  .carousel img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  /* Video  */
+  video {
+    width: 100%;
+    height: 500px;
+  }
+
+  /* aboute fragma sektion */
+
+  .about-sektion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
 }
