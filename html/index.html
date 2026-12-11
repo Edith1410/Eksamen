@@ -8,18 +8,49 @@
     <link rel="stylesheet" href="../css/index.css" />
   </head>
   <body>
-    <header><img src="" alt="" /></header>
+    <header class="header">
+      <img src="" alt="" />
+
+      <button class="menu-button" aria-controls="menu-dialog">
+        ☰
+        <span class="sr-only">Åbn menu</span
+        ><!-- kun til skærmlæsere -->
+      </button>
+      <dialog id="menu-dialog" class="menu">
+        <button class="close-button">✕</button>
+        <nav>
+          <ul>
+            <li><a href="#">HOME</a></li>
+            <li><a href="#">SHOP</a></li>
+            <li><a href="#">COLLECTIONS</a></li>
+            <li><a href="#">ABOUTS</a></li>
+          </ul>
+        </nav>
+      </dialog>
+    </header>
     <main>
-      <img class="herobillede" src="../billeder.forside/Hero billede.webp" alt="herobillede af en mand i venstre side og en dame i højre ssom kigger ind på hinanden" />
+      <div class="hero">
+        <img src="../billeder.forside/Hero billede.webp" alt="herobillede af en mand i venstre side og en dame i højre ssom kigger ind på hinanden" />
+
+        <div class="herotekst">
+          <h1>INTO THE UNKNOWN</h1>
+          <button class="explore">EXPOLRE</button>
+        </div>
+      </div>
 
       <h1>CATEGORIES</h1>
 
-      <button>EXPOLRE ALL PRODUCTS</button>
+      <section></section>
+
+      <button class="explore">EXPOLRE ALL PRODUCTS</button>
 
       <h2>STYLING INSPIRATION FOR THE HOLIDAYS</h2>
 
       <div class="carousel">
         <div class="carousel-track">
+          <img src="../billeder.forside/Billede 7.webp" alt="" />
+          <img src="../billeder.forside/Billede 8.webp" alt="" />
+          <img src="../billeder.forside/Billede 5.webp" alt="" />
           <img src="../billeder.forside/Billede 1 .webp" alt="" />
           <img src="../billeder.forside/Billede 3.webp" alt="" />
           <img src="../billeder.forside/Billede 2.webp" alt="" />
@@ -28,20 +59,38 @@
         </div>
       </div>
 
-      <img src="" alt="" />
-      <video src=""></video>
-      <h1>FARGMA</h1>
-      <p>The sea holds secrets – shadows moving beneath the surface, and fragments waiting to be discovered. Fragma is a tribute to the undiscovered, to what is only sensed in reflections and fragments.</p>
+      <h3>GIFTS</h3>
+      <img class="gift" src="../billeder.forside/Gaveæske med satinbånd.webp" alt="" />
 
-      <p>
-        Through organic lines and textures, a unique jewellery collection has come to live – a balance between rawness and refinement. Surfaces shaped by depth, catch the light and transform through movement. Interconnected elements create a sense of
-        connection – parts of a greater whole, scattered and brought back together.
-      </p>
+      <div class="about-sektion">
+        <video autoplay muted loop src="../billeder.forside/copy_5BEF97E5-EAA8-4EBD-81F0-9699FC9336B9.mov"></video>
 
-      <p>Fragma is an invitation to feel the unknown, to carry the mystery, and let the echo of the hidden live on.</p>
+        <div>
+          <h3>FARGMA</h3>
+          <p>The sea holds secrets – shadows moving beneath the surface, and fragments waiting to be discovered. Fragma is a tribute to the undiscovered, to what is only sensed in reflections and fragments.</p>
 
-      <button>READ MORE</button>
+          <p>
+            Through organic lines and textures, a unique jewellery collection has come to live – a balance between rawness and refinement. Surfaces shaped by depth, catch the light and transform through movement. Interconnected elements create a
+            sense of connection – parts of a greater whole, scattered and brought back together.
+          </p>
+
+          <p>Fragma is an invitation to feel the unknown, to carry the mystery, and let the echo of the hidden live on.</p>
+
+          <button class="Read-more">READ MORE</button>
+        </div>
+      </div>
     </main>
     <footer></footer>
+
+    <script>
+      const dialog = document.querySelector("#menu-dialog");
+      const openBtn = document.querySelector(".menu-button");
+      const closeBtn = document.querySelector(".close-button");
+
+      openBtn.addEventListener("click", () => dialog.showModal());
+      closeBtn.addEventListener("click", () => dialog.close());
+
+      dialog.querySelectorAll("a").forEach((link) => link.addEventListener("click", () => dialog.close()));
+    </script>
   </body>
 </html>
