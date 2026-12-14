@@ -1,0 +1,18 @@
+.product-details {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100px;
+}
+#cart {
+  background-color: #0b294b;
+  color: #faf9f6;
+  height: 34px;
+  width: 221px;
+  margin: 1px;
+  padding: 5px;
+  border: none;
+  justify-content: center;
+  align-items: center;
+}

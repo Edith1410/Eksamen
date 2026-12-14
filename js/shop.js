@@ -9,25 +9,26 @@ const options = {
 const productsContainer = document.querySelector(".products");
 
 async function getProducts() {
-  const response = await fetch(endpoint, options);
+  if (!productsContainer) return;
 
+  const response = await fetch(endpoint, options);
   const products = await response.json();
 
   productsContainer.innerHTML = products
     .map(
       (product) => `
-      <a href=product.html?id=${product.id}>
+      <a href="product.html?id=${product.id}">
         <article class="product-card">
           <img
             src="/img/produkter/${product.image_url}"
             alt="${product.product_name}"
           />
-           <div class="product-info">
-          <h2>${product.product_name}</h2>
-          <p>${product.price} kr.</p>
-           </div>
+          <div class="product-info">
+            <h2>${product.product_name}</h2>
+            <p>${product.price} kr.</p>
+          </div>
         </article>
-        </a>
+      </a>
       `,
     )
     .join("");

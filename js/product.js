@@ -1,33 +1,48 @@
-const id = new URLSearchParams(window.location.search).get("id");
+const params = new URLSearchParams(window.location.search);
+const id = params.get("id");
 
-console.log("id");
+const endpoint = `https://otucxuzxqwpgtuqcfuwu.supabase.co/rest/v1/Smykker` + `?select=*` + `&id=eq.${encodeURIComponent(id ?? "")}`;
 
-const endpoint = `https://kea-alt-del.dk/t7/api/products/${id}`;
+const options = {
+  headers: {
+    apikey: "sb_publishable_Q3IigioJZ16-_z7oky92cw_bA0qPTyS",
+  },
+};
 
-const produkt = document.querySelector("#produkt");
+async function getProduct() {
+  const productContainer = document.querySelector("#produkt");
+  if (!productContainer) return;
 
-const tilbageknap = document.querySelector("#tilbageknap");
-tilbageknap.addEventListener("click", () => history.back());
+  if (!id) {
+    productContainer.innerHTML = "<p>Product not found</p>";
+    return;
+  }
 
-fetch(endpoint)
-  .then((res) => res.json())
-  .then(visData);
+  const response = await fetch(endpoint, options);
+  const products = await response.json();
+  const product = products[0];
 
-function visData(element) {
-  console.log(element);
-  produkt.innerHTML = `<a href=productdetails.html?id=${element.id}>
-        <article class="detailview">
-        <div>
-        <img src=https://kea-alt-del.dk/t7/images/webp/640/${element.id}.webp alt="produktbillede" />
-        </div>
-        <div class="text">
-            <h2>${element.productdisplayname}</h2>
-            <h3>${element.brandname}</h3>
-            <p>kr. ${element.price},-</p>
-            <p>${element.category}</p>
-            <p>${element.gender}</p>
-            <p>${element.description}</p>
-            </div>
-        </article>
-        </a>`;
+  if (!product) {
+    productContainer.innerHTML = "<p>Product not found</p>";
+    return;
+  }
+
+  productContainer.innerHTML = `
+    <article class="product-details">
+      <img
+        src="/img/produkter/${product.image_url}"
+        alt="${product.product_name}"
+      />
+      <h1>${product.product_name}</h1>
+     <p>${product.material}</p>
+      <p>${product.price} kr.</p>
+    </article>
+  `;
+}
+
+getProduct();
+
+const backButton = document.querySelector("#tilbageknap");
+if (backButton) {
+  backButton.addEventListener("click", () => window.history.back());
 }
