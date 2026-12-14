@@ -280,6 +280,7 @@
 
   .about-sektion {
     margin: 30px;
+    flex-direction: column-reverse;
   }
 
   /* Video  */
@@ -306,7 +307,7 @@
   .explore {
     display: block;
     margin: 0 auto;
-    font-size: 15px;
+    font-size: 13px;
 
     background-color: #0b294b;
     color: white;
@@ -319,7 +320,7 @@
     color: white;
     border: none;
 
-    font-size: 15px;
+    font-size: 13px;
     padding: 15px;
   }
 
@@ -432,6 +433,7 @@
   .gift-sektion h3 {
     position: absolute;
     left: 120px;
+    font-size: 30px;
   }
 
   .gift-img {
@@ -441,11 +443,19 @@
 
   /* About sektion */
 
-  .about-sektion {
-    display: grid;
-  }
-
   video {
     width: 100%;
+    grid-column: 1;
+  }
+
+  .about-sektion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .about-tekst {
+    margin-left: 10%;
+    margin-right: 10%;
   }
 }
