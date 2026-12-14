@@ -22,8 +22,44 @@
           <nav>
             <ul>
               <li><a href="../html/index.html">HOME</a></li>
-              <li><a href="../html/shop.html">SHOP</a></li>
-              <li><a href="../html/collection.html">COLLECTIONS</a></li>
+
+              <li class="shop-menu">
+                <!-- SHOP link til desktop -->
+                <a href="../html/shop.html" class="shop-desktop"> SHOP </a>
+
+                <!-- SHOP knap til mobil -->
+                <button class="shop-toggle" aria-expanded="false" aria-controls="shop-submenu">
+                  SHOP
+                  <span class="shop-arrow">⌄</span>
+                </button>
+
+                <!-- Undermenu -->
+                <ul class="shop-submenu" id="shop-submenu">
+                  <li><a href="../html/shop.html">ALL PRODUCTS</a></li>
+                  <li><a href="../html/shop.html#rings">RINGS</a></li>
+                  <li><a href="../html/shop.html#earrings">EARRINGS</a></li>
+                  <li><a href="../html/shop.html#bracelet">BRACELET</a></li>
+                  <li><a href="../html/shop.html#necklace">NECKLACE</a></li>
+                </ul>
+              </li>
+
+              <li class="shop-menu">
+                <!-- Shop knap til desktop -->
+                <a href="../html/collection.html" class="shop-desktop">COLLECTIONS</a>
+
+                <!-- Shop knap til mobil -->
+                <button class="shop-toggle" aria-expanded="false" aria-controls="collection-submenu">
+                  COLLECTIONS
+                  <span class="shop-arrow">⌄</span>
+                </button>
+
+                <!-- Undermenu -->
+                <ul class="shop-submenu" id="collection-submenu">
+                  <li><a href="../html/collection.html">INTO THE UNKOWN</a></li>
+                  <li><a href="">COMMING SOON</a></li>
+                </ul>
+              </li>
+
               <li><a href="../html/about.html">ABOUT</a></li>
             </ul>
           </nav>

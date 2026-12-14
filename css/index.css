@@ -1,10 +1,9 @@
+body {
+  margin: 0;
+}
+
 /* MOBIL */
-
 @media (max-width: 800px) {
-  body {
-    margin: 0;
-  }
-
   h1,
   h2 {
     text-align: center;
@@ -129,6 +128,7 @@
     height: 100vh;
     margin: 0;
     box-sizing: border-box;
+    background-color: #faf9f6;
   }
 
   /* BACKDROP */
@@ -293,10 +293,6 @@
 /* COMPUTER */
 
 @media (min-width: 800px) {
-  body {
-    margin: 0;
-  }
-
   h1,
   h2 {
     text-align: center;
@@ -442,7 +438,6 @@
   }
 
   /* About sektion */
-
   video {
     width: 100%;
     grid-column: 1;
@@ -457,5 +452,104 @@
   .about-tekst {
     margin-left: 10%;
     margin-right: 10%;
+  }
+}
+
+/* SHOP UNDERMENU */
+/* MOBIL */
+@media (max-width: 800px) {
+  .shop-desktop {
+    display: none !important;
+  }
+
+  .shop-toggle {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 10px 0;
+    background: none;
+    border: none;
+    color: #0b294b;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+  }
+
+  .shop-submenu {
+    display: block;
+    padding: 0 0 0 15px;
+    margin: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    transition:
+      max-height 0.4s ease,
+      opacity 0.3s ease;
+  }
+
+  .shop-submenu.open {
+    max-height: 300px;
+    opacity: 1;
+  }
+
+  .shop-submenu a {
+    font-size: 13px;
+    padding: 8px 0;
+  }
+
+  .shop-arrow {
+    transition: transform 0.3s ease;
+    font-size: 1.3rem;
+  }
+
+  .shop-toggle.active .shop-arrow {
+    transform: rotate(180deg);
+  }
+}
+
+/* DESKTOP – SHOP MENU */
+@media (min-width: 800px) {
+  .shop-menu {
+    position: relative;
+  }
+
+  .shop-toggle {
+    display: none;
+  }
+
+  .shop-submenu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+
+    display: block;
+    width: max-content;
+
+    margin: 0;
+    padding: 10px 15px;
+
+    opacity: 0;
+    visibility: hidden;
+
+    max-height: none;
+
+    transform: translateY(5px);
+    transition:
+      opacity 0.3s ease,
+      transform 0.3s ease;
+
+    z-index: 200;
+  }
+
+  .shop-menu:hover > .shop-submenu,
+  .shop-menu:focus-within > .shop-submenu {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .shop-submenu a {
+    white-space: nowrap;
   }
 }
