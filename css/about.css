@@ -430,10 +430,15 @@ p {
 
  /* video sektion på about */
 
+
 .fragma-video {
     width: 100%;
-    max-width: 550px;
-    margin: 0 auto;
-    padding: 60px 20px;
     text-align: center;
+}
+
+.fragma-video video {
+    width: 100%;
+    height: 80vh;
+    object-fit: cover;
+    display: block;
 }
