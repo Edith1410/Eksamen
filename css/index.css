@@ -1,133 +1,58 @@
+/* GENERELT */
+
 body {
   margin: 0;
 }
 
 /* MOBIL */
 @media (max-width: 800px) {
+  /* TYPOGRAFI */
   h1,
   h2 {
     text-align: center;
     font-size: 20px;
   }
 
-  /* Header  */
-
-  /* Burger menu */
-
-  /* .menu-button {
-    font-size: 1.8rem;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 10px;
-    color: #0b294b;
-
-    position: relative;
-    z-index: 11;
-  } */
-
-  /* .header {
+  /* HEADER – MOBIL */
+  .header {
     position: absolute;
     width: 100%;
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 15px 20px;
     box-sizing: border-box;
-  } */
+    z-index: 100;
+  }
+
+  /* LOGO */
+  .logo {
+    display: block;
+    width: 120px;
+  }
 
   /* BURGER MENU */
-  /* .menu-button {
+  .menu-button {
     font-size: 1.8rem;
     background: none;
     border: none;
     cursor: pointer;
     padding: 10px;
     color: #0b294b;
-    margin-left: auto;
-    position: relative;
-    z-index: 11;
-  } */
-
-  /* screen reader text */
-  /* .sr-only {
-    position: absolute;
-    left: -9999px;
-  } */
-  /* dialog */
-  /* .menu {
-    border: none;
-    padding: 2rem;
-    width: 250px;
-    height: 100vh;
-    margin: 0;
-  } */
-
-  /* backdrop */
-  /* .menu::backdrop {
-    background: rgba(0, 0, 0, 0.4);
   }
-
-  .menu ul {
-    list-style: none;
-    padding: 0;
-  }
-
-  .menu a {
-    display: block;
-    padding: 10px 0;
-    text-decoration: none;
-    color: #0b294b;
-    position: relative;
-  }
-
-  .menu ul ::after {
-    content: "";
-    position: absolute;
-    width: 0;
-    height: 1px;
-    background-color: #0b294b;
-    left: 0;
-    bottom: -2px;
-    transition: width 0.5s ease;
-  }
-
-  .menu ul :hover::after {
-    width: 60%;
-  }
-
-  .close-button {
-    background: none;
-    border: none;
-    font-size: 1.5rem;
-    cursor: pointer;
-    color: #0b294b;
-  } */
-
-  /* HEADER – MOBIL */
-  /* BURGER MENU */
 
   /* SCREEN READER TEXT */
   .sr-only {
     position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
+    left: -9999px;
   }
 
-  /* DIALOG */
+  /* DIALOG MENU */
   .menu {
     border: none;
     padding: 2rem;
     width: 250px;
     height: 100vh;
     margin: 0;
-    box-sizing: border-box;
     background-color: #faf9f6;
   }
 
@@ -174,290 +99,7 @@ body {
     color: #0b294b;
   }
 
-  /* HEADER – MOBIL */
-  .header {
-    position: absolute;
-    margin-top: 0;
-
-    width: 100%;
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    box-sizing: border-box;
-    z-index: 100;
-  }
-
-  /* LOGO */
-  .logo {
-    display: block;
-    width: 120px;
-  }
-
-  /* BURGER MENU */
-  .menu-button {
-    font-size: 1.8rem;
-    background: none;
-    border: none;
-    cursor: pointer;
-    padding: 10px;
-    color: #0b294b;
-  }
-
-  /* HERO */
-  .hero {
-    position: relative;
-    width: 100%;
-  }
-
-  .hero img {
-    display: block;
-    width: 100%;
-    height: auto;
-    object-fit: cover;
-  }
-
-  .herotekst {
-    position: absolute;
-    top: 30%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-  }
-
-  /* knapper */
-  .explore {
-    display: block;
-    margin: 0 auto;
-
-    font-size: 10px;
-
-    background-color: #0b294b;
-    color: white;
-    border: none;
-    padding: 10px;
-  }
-
-  .Read-more {
-    background-color: #0b294b;
-    color: white;
-    border: none;
-
-    font-size: 10px;
-    padding: 10px;
-  }
-
-  /* Karusel */
-  .carousel {
-    width: 100%;
-    overflow-y: hidden;
-    overflow-x: auto;
-  }
-
-  .carousel-track {
-    display: flex;
-    gap: 5px;
-  }
-
-  .carousel img {
-    width: 100%;
-    height: 300px;
-    object-fit: cover;
-  }
-
-  /* gift sektion */
-  .gift-sektion {
-    margin-top: 30px;
-  }
-
-  .gift-sektion h3 {
-    position: absolute;
-    left: 40px;
-  }
-
-  .gift-img {
-    width: 100%;
-    height: 200px;
-  }
-
-  .about-sektion {
-    margin: 30px;
-    flex-direction: column-reverse;
-  }
-
-  /* Video  */
-  video {
-    width: 100%;
-    margin-top: 30px;
-  }
-}
-
-/* COMPUTER */
-
-@media (min-width: 800px) {
-  h1,
-  h2 {
-    text-align: center;
-  }
-
-  /* Knapper */
-
-  .explore {
-    display: block;
-    margin: 0 auto;
-    font-size: 13px;
-
-    background-color: #0b294b;
-    color: white;
-    border: none;
-    padding: 15px;
-  }
-
-  .Read-more {
-    background-color: #0b294b;
-    color: white;
-    border: none;
-
-    font-size: 13px;
-    padding: 15px;
-  }
-
-  /* HEADER */
-  .logo {
-    width: 250px;
-  }
-
-  .header {
-    position: absolute;
-    display: flex;
-    align-items: center;
-
-    z-index: 100;
-  }
-
-  .menu-button {
-    display: none;
-  }
-
-  .close-button {
-    display: none;
-  }
-
-  .menu::backdrop {
-    display: none;
-  }
-
-  .menu {
-    display: flex;
-    position: static;
-    border: none;
-    background: transparent;
-  }
-
-  .menu nav ul {
-    display: flex;
-
-    gap: 30px;
-    list-style: none;
-  }
-
-  .menu a {
-    display: block;
-    padding: 10px 0;
-    text-decoration: none;
-    color: #0b294b;
-    position: relative;
-  }
-
-  /* HOVER UNDERSTREGNING */
-  .menu a::after {
-    content: "";
-    position: absolute;
-    width: 0;
-    height: 1px;
-    background-color: #0b294b;
-    left: 0;
-    bottom: 5px;
-    transition: width 0.5s ease;
-  }
-
-  .menu a:hover::after {
-    width: 100%;
-  }
-
-  /* HERO*/
-  .hero {
-    position: relative;
-    width: 100%;
-  }
-
-  .hero img {
-    width: 100%;
-    height: 750px;
-    object-fit: cover;
-  }
-
-  .herotekst {
-    position: absolute;
-    top: 45%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-  }
-
-  /* Karusel  */
-  .carousel {
-    width: 100%;
-    overflow-y: hidden;
-    overflow-x: auto;
-  }
-
-  .carousel-track {
-    display: flex;
-    gap: 5px;
-  }
-
-  .carousel img {
-    width: 100%;
-    height: 500px;
-    object-fit: cover;
-  }
-
-  /* Gift billede */
-
-  .gift-sektion {
-    margin-top: 30px;
-  }
-
-  .gift-sektion h3 {
-    position: absolute;
-    left: 120px;
-    font-size: 30px;
-  }
-
-  .gift-img {
-    width: 100%;
-    height: 300%;
-  }
-
-  /* About sektion */
-  video {
-    width: 100%;
-    grid-column: 1;
-  }
-
-  .about-sektion {
-    display: grid;
-    grid-template-columns: 1fr 1fr;
-    align-items: center;
-  }
-
-  .about-tekst {
-    margin-left: 10%;
-    margin-right: 10%;
-  }
-}
-
-/* SHOP UNDERMENU */
-/* MOBIL */
-@media (max-width: 800px) {
+  /* SHOP DROPDOWN */
   .shop-desktop {
     display: none !important;
   }
@@ -506,10 +148,182 @@ body {
   .shop-toggle.active .shop-arrow {
     transform: rotate(180deg);
   }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    width: 100%;
+  }
+
+  .hero img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  .herotekst {
+    position: absolute;
+    top: 30%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* KNAPPER */
+  .explore {
+    display: block;
+    margin: 0 auto;
+
+    font-size: 10px;
+
+    background-color: #0b294b;
+    color: white;
+    border: none;
+    padding: 10px;
+  }
+
+  .Read-more {
+    background-color: #0b294b;
+    color: white;
+    border: none;
+
+    font-size: 10px;
+    padding: 10px;
+  }
+
+  /* KARUSEL */
+  .carousel {
+    width: 100%;
+    overflow-y: hidden;
+    overflow-x: auto;
+  }
+
+  .carousel-track {
+    display: flex;
+    gap: 5px;
+  }
+
+  .carousel img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+  }
+
+  /* GIFT SEKTION*/
+  .gift-sektion {
+    margin-top: 30px;
+  }
+
+  .gift-sektion h3 {
+    position: absolute;
+    left: 40px;
+  }
+
+  .gift-img {
+    width: 100%;
+    height: 200px;
+  }
+
+  /* ABOUT SEKTION */
+  .about-sektion {
+    margin: 30px;
+    flex-direction: column-reverse;
+  }
+
+  /* Video  */
+  video {
+    width: 100%;
+    margin-top: 30px;
+  }
 }
 
-/* DESKTOP – SHOP MENU */
+/* COMPUTER */
 @media (min-width: 800px) {
+  h1,
+  h2 {
+    text-align: center;
+  }
+
+  /* KNAPPER */
+
+  .explore {
+    display: block;
+    margin: 0 auto;
+    font-size: 13px;
+
+    background-color: #0b294b;
+    color: white;
+    border: none;
+    padding: 15px;
+  }
+
+  .Read-more {
+    background-color: #0b294b;
+    color: white;
+    border: none;
+
+    font-size: 13px;
+    padding: 15px;
+  }
+
+  /* HEADER */
+  .logo {
+    width: 250px;
+  }
+
+  .header {
+    position: absolute;
+    display: flex;
+    align-items: center;
+
+    z-index: 100;
+  }
+
+  .menu-button,
+  .close-button,
+  .menu::backdrop {
+    display: none;
+  }
+
+  .menu {
+    display: flex;
+    position: static;
+    border: none;
+    background: transparent;
+  }
+
+  .menu nav ul {
+    display: flex;
+
+    gap: 30px;
+    list-style: none;
+  }
+
+  .menu a {
+    display: block;
+    padding: 10px 0;
+    text-decoration: none;
+    color: #0b294b;
+    position: relative;
+  }
+
+  /* HOVER UNDERSTREGNING */
+  .menu a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 1px;
+    background-color: #0b294b;
+    left: 0;
+    bottom: 5px;
+    transition: width 0.5s ease;
+  }
+
+  .menu a:hover::after {
+    width: 100%;
+  }
+
+  /* SHOP DROPDOWN */
   .shop-menu {
     position: relative;
   }
@@ -522,23 +336,17 @@ body {
     position: absolute;
     top: 100%;
     left: 0;
-
     display: block;
     width: max-content;
-
     margin: 0;
     padding: 10px 15px;
-
     opacity: 0;
     visibility: hidden;
-
     max-height: none;
-
     transform: translateY(5px);
     transition:
       opacity 0.3s ease,
       transform 0.3s ease;
-
     z-index: 200;
   }
 
@@ -551,5 +359,77 @@ body {
 
   .shop-submenu a {
     white-space: nowrap;
+  }
+
+  /* HERO */
+  .hero {
+    position: relative;
+    width: 100%;
+  }
+
+  .hero img {
+    width: 100%;
+    height: 750px;
+    object-fit: cover;
+  }
+
+  .herotekst {
+    position: absolute;
+    top: 45%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+  }
+
+  /* KARUSEL */
+  .carousel {
+    width: 100%;
+    overflow-y: hidden;
+    overflow-x: auto;
+  }
+
+  .carousel-track {
+    display: flex;
+    gap: 5px;
+  }
+
+  .carousel img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+  }
+
+  /* GIFT SEKTION */
+
+  .gift-sektion {
+    margin-top: 30px;
+  }
+
+  .gift-sektion h3 {
+    position: absolute;
+    left: 120px;
+    font-size: 30px;
+  }
+
+  .gift-img {
+    width: 100%;
+    height: 300%;
+  }
+
+  /* ABOUT SEKTION */
+
+  .about-sektion {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+  }
+
+  .about-tekst {
+    margin-left: 10%;
+    margin-right: 10%;
+  }
+
+  video {
+    width: 100%;
+    grid-column: 1;
   }
 }
