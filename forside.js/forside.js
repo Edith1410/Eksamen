@@ -1,3 +1,5 @@
+// MENU
+
 const dialog = document.querySelector("#menu-dialog");
 const openBtn = document.querySelector(".menu-button");
 const closeBtn = document.querySelector(".close-button");
@@ -38,3 +40,17 @@ dialog.querySelectorAll("a").forEach((link) => {
     dialog.close();
   });
 });
+
+// PRODUKTER
+const endpoint = "https://kea-alt-del.dk/t7/api/categories";
+
+const catlisteContainer = document.querySelector("#catlisteContainer");
+
+fetch(endpoint).then((res) => res.json().then(visData));
+
+function visData(json) {
+  console.log(json);
+  json.forEach((element) => {
+    catlisteContainer.innerHTML += `<a href=produktliste.html?cat=${encodeURI(element.category)}> ${element.category} </a>`;
+  });
+}

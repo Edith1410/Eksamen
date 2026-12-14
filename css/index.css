@@ -264,6 +264,8 @@ body {
 
     font-size: 13px;
     padding: 15px;
+
+    margin-bottom: 300px;
   }
 
   /* HEADER */
@@ -378,6 +380,21 @@ body {
     top: 45%;
     left: 50%;
     transform: translate(-50%, -50%);
+  }
+
+  /* CATEGORI LISTE CONTENER */
+  #catlisteContainer {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 1rem;
+    margin: 50px;
+
+    a {
+      text-align: center;
+      text-decoration: none;
+      color: #0b294b;
+      background-color: #7c9cc0;
+    }
   }
 
   /* KARUSEL */
