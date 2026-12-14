@@ -16,6 +16,7 @@ async function getProducts() {
   productsContainer.innerHTML = products
     .map(
       (product) => `
+      <a href=product.html?id=${product.id}>
         <article class="product-card">
           <img
             src="/img/produkter/${product.image_url}"
@@ -26,6 +27,7 @@ async function getProducts() {
           <p>${product.price} kr.</p>
            </div>
         </article>
+        </a>
       `,
     )
     .join("");
