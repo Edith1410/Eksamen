@@ -13,6 +13,28 @@ body {
     font-size: 20px;
   }
 
+  /* KNAPPER */
+  .explore {
+    display: block;
+    margin: 0 auto;
+
+    font-size: 10px;
+
+    background-color: #0b294b;
+    color: white;
+    border: none;
+    padding: 10px;
+  }
+
+  .Read-more {
+    background-color: #0b294b;
+    color: white;
+    border: none;
+
+    font-size: 10px;
+    padding: 10px;
+  }
+
   /* HEADER – MOBIL */
   .header {
     position: absolute;
@@ -169,26 +191,20 @@ body {
     transform: translate(-50%, -50%);
   }
 
-  /* KNAPPER */
-  .explore {
-    display: block;
-    margin: 0 auto;
-
-    font-size: 10px;
-
-    background-color: #0b294b;
-    color: white;
-    border: none;
-    padding: 10px;
+  /* CATEGORI LISTE CONTENER */
+  #catlisteContainer {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    margin: 30px;
   }
 
-  .Read-more {
-    background-color: #0b294b;
-    color: white;
-    border: none;
-
-    font-size: 10px;
-    padding: 10px;
+  a {
+    text-align: center;
+    text-decoration: none;
+    color: #0b294b;
+    background-color: #7c9cc0;
+    padding: 20px;
   }
 
   /* KARUSEL */
@@ -264,8 +280,6 @@ body {
 
     font-size: 13px;
     padding: 15px;
-
-    margin-bottom: 300px;
   }
 
   /* HEADER */
@@ -386,7 +400,7 @@ body {
   #catlisteContainer {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    gap: 1rem;
+    gap: 20px;
     margin: 50px;
 
     a {
@@ -394,6 +408,7 @@ body {
       text-decoration: none;
       color: #0b294b;
       background-color: #7c9cc0;
+      padding: 20px;
     }
   }
 
