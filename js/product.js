@@ -36,6 +36,8 @@ async function getProduct() {
       <h1>${product.product_name}</h1>
      <p>${product.material}</p>
       <p>${product.price} kr.</p>
+      <a> PRODUCT </a>
+        <p>${product.product} kr.</p>
     </article>
   `;
 }

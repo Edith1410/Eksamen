@@ -31,7 +31,21 @@
     </header>
     <main>
       <img src="../img/shop-hero_result.webp" alt="Dame med smykker" />
-      <button>FILTER</button>
+      <div class="filter-container">
+        <button class="filter-button" id="filterButton" aria-expanded="false" aria-controls="filterDropdown">FILTER <span id="filterArrow">+</span></button>
+
+        <div class="filter-dropdown" id="filterDropdown">
+          <button class="filter-option" data-category="all">ALL</button>
+
+          <button class="filter-option" data-category="earrings">EARRINGS</button>
+
+          <button class="filter-option" data-category="rings">RINGS</button>
+
+          <button class="filter-option" data-category="necklaces">NECKLACES</button>
+
+          <button class="filter-option" data-category="bracelets">BRACELETS</button>
+        </div>
+      </div>
       <section class="products"></section>
     </main>
     <footer>
