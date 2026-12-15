@@ -208,20 +208,46 @@ body {
   }
 
   /* CATEGORI LISTE CONTENER */
-  #catlisteContainer {
+  #catListeContainer {
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 20px;
     margin: 30px;
   }
 
-  /* a {
+  .category-card {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 180px;
+    overflow: hidden;
+    color: white;
     text-align: center;
     text-decoration: none;
-    color: #0b294b;
     background-color: #7c9cc0;
-    padding: 20px;
-  } */
+  }
+
+  .category-card::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background: rgb(0 0 0 / 30%);
+  }
+
+  .category-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .category-card span {
+    position: relative;
+    z-index: 1;
+    padding: 12px;
+    font-weight: 600;
+  }
 
   /* KARUSEL */
   .carousel {
@@ -434,19 +460,15 @@ body {
   }
 
   /* CATEGORI LISTE CONTENER */
-  #catlisteContainer {
+  #catListeContainer {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
     gap: 20px;
     margin: 50px;
+  }
 
-    a {
-      text-align: center;
-      text-decoration: none;
-      color: #0b294b;
-      background-color: #7c9cc0;
-      padding: 20px;
-    }
+  .category-card {
+    min-height: 260px;
   }
 
   /* KARUSEL */
@@ -499,8 +521,48 @@ body {
     width: 100%;
     grid-column: 1;
   }
-}
+  /* CATEGORI LISTE CONTENER */
+  #catListeContainer {
+    display: grid;
+    grid-template-columns: (1fr 1fr 1fr 1fr);
+    gap: 20px;
+    margin: 30px;
+  }
 
+  .category-card {
+    position: relative;
+    display: grid;
+    place-items: center;
+    min-height: 180px;
+    overflow: hidden;
+    color: white;
+    text-align: center;
+    text-decoration: none;
+    background-color: #7c9cc0;
+  }
+
+  .category-card::after {
+    position: absolute;
+    inset: 0;
+    content: "";
+    background: rgb(0 0 0 / 30%);
+  }
+
+  .category-card img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .category-card span {
+    position: relative;
+    z-index: 1;
+    padding: 12px;
+    font-weight: 600;
+  }
+}
 
 /* MOBIL – PLACERING AF HEADERENS ELEMENTER */
 
