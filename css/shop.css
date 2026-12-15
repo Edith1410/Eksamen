@@ -2,69 +2,6 @@ img {
   max-width: 100%;
 }
 
-/* filter knap */
-.filter-container {
-  position: relative;
-  width: 100%;
-}
-
-.filter-button {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  background-color: #0b294b;
-  color: #faf9f7;
-  width: 115px;
-  padding: 10px 10px;
-  margin-top: 15px;
-  margin-bottom: 5px;
-  margin-left: 5px;
-  cursor: pointer;
-}
-
-#filterArrow {
-  font-size: 20px;
-}
-
-.filter-dropdown {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  padding: 0 10px;
-  transition:
-    max-height 0.35s ease,
-    opacity 0.25s ease,
-    padding 0.35s ease;
-  background: #faf9f7;
-}
-
-.filter-dropdown.open {
-  max-height: 300px;
-  opacity: 1;
-  padding: 10px;
-}
-
-.filter-option {
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid #ddd;
-  text-align: left;
-  padding: 10px 0;
-  font-family: Georgia, serif;
-  font-size: 17px;
-  cursor: pointer;
-}
-
-.filter-option.active {
-  font-weight: bold;
-}
-
-.filter-option:hover {
-  opacity: 0.5;
-}
 @media (max-width: 800px) {
   .products {
     display: grid;

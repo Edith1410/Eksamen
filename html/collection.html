@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../css/general.css" />
     <!-- <link rel="stylesheet" href="../css/index.css" /> -->
-    <title>Document</title>
+    <title>COLLECTION</title>
   </head>
   <body>
     <header class="header">
@@ -86,7 +86,22 @@
       </p>
       <p>This collection is an invitation to feel the unknown, to carry the mystery, and let the echo of the hidden live on.</p>
       <h2>ALL COLLECTIONS</h2>
-      <button class="filterBTN">FILTER</button>
+      <div class="filter-container">
+        <button class="filter-button" id="filterButton" aria-expanded="false" aria-controls="filterDropdown">FILTER <span id="filterArrow">+</span></button>
+
+        <div class="filter-dropdown" id="filterDropdown">
+          <button class="filter-option" data-category="all">ALL</button>
+
+          <button class="filter-option" data-category="earrings">EARRINGS</button>
+
+          <button class="filter-option" data-category="rings">RINGS</button>
+
+          <button class="filter-option" data-category="necklaces">NECKLACES</button>
+
+          <button class="filter-option" data-category="bracelets">BRACELETS</button>
+        </div>
+      </div>
+      <section class="products"></section>
       <a href="collection2.html">NEXT</a>
     </main>
     <footer>
