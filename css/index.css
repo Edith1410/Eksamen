@@ -199,13 +199,13 @@ body {
     margin: 30px;
   }
 
-  a {
+  /* a {
     text-align: center;
     text-decoration: none;
     color: #0b294b;
     background-color: #7c9cc0;
     padding: 20px;
-  }
+  } */
 
   /* KARUSEL */
   .carousel {
@@ -289,10 +289,33 @@ body {
 
   .header {
     position: absolute;
-    display: flex;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
     align-items: center;
-
+    box-sizing: border-box;
     z-index: 100;
+  }
+
+  .logo {
+    grid-column: 1;
+    justify-self: start;
+  }
+  .menu {
+    grid-column: 2;
+    justify-self: center;
+    margin: 0;
+    padding: 0;
+    position: static;
+  }
+  #kurvimg {
+    position: absolute;
+    right: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    max-width: 40px;
   }
 
   .menu-button,
