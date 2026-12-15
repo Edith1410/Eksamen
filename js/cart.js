@@ -13,8 +13,6 @@ function getCart() {
 // Gem kurven i localStorage
 function saveCart(cart) {
   localStorage.setItem(CART_KEY, JSON.stringify(cart));
-
-  // Opdater kurven på siden
   updateCart();
 }
 
@@ -106,15 +104,21 @@ function createCart() {
           <span>SUBTOTAL</span>
           <strong id="cart-subtotal">0 kr.</strong>
         </div>
+
         <p>Shipping and taxes calculated at checkout.</p>
+
         <button id="checkout-button">CONTINUE</button>
-        <p class="checkout-note">Checkout is not available in this prototype.</p>
       </div>
     </aside>
   `);
 
   document.querySelector("#close-cart").addEventListener("click", closeCart);
   document.querySelector("#cart-overlay").addEventListener("click", closeCart);
+
+  // SEND KUNDEN TIL CHECKOUT
+  document.querySelector("#checkout-button").addEventListener("click", () => {
+    window.location.href = "checkout.html";
+  });
 
   updateCart();
 }
@@ -143,6 +147,7 @@ function updateCart() {
   });
 
   const totalItemsElement = document.querySelector("#cart-total-items");
+
   if (totalItemsElement) {
     totalItemsElement.textContent = totalItems;
   }
@@ -155,6 +160,7 @@ function updateCart() {
     productsContainer.innerHTML = cart.map((item) => `
       <article class="cart-item">
         <img src="../img/produkter/${item.image}" alt="${item.name}">
+
         <div class="cart-item-info">
           <h3>${item.name}</h3>
           <p>${item.price} kr.</p>
@@ -174,6 +180,7 @@ function updateCart() {
   }
 
   const subtotal = document.querySelector("#cart-subtotal");
+
   if (subtotal) {
     subtotal.textContent = `${getTotalPrice()} kr.`;
   }
