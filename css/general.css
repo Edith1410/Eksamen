@@ -400,3 +400,58 @@ body {
     white-space: nowrap;
   }
 }
+
+/* CART BUTTONS */
+
+/* Gælder knapper og elementer med klassen .button inde i indkøbskurven.
+   Mere specifikke regler kan tilsidesætte den generelle knapstyling ovenfor. */
+#cart-section button,
+#cart-section .button {
+    font-family: inherit;
+    font-size: 12px;
+    letter-spacing: 1.5px;
+    text-transform: uppercase; /* Viser knappeteksten med store bogstaver. */
+    padding: 12px 24px;
+    border: 1px solid var(--color-black);
+    background: transparent;
+    color: var(--color-black);
+    cursor: pointer;
+    transition: all 0.3s ease; /* Gør ændringer i styling glidende over 0,3 sekunder. */
+}
+
+/* Hover-effekt på knapper i indkøbskurven. */
+#cart-section button:hover,
+#cart-section .button:hover {
+    background: var(--color-black);
+    color: var(--color-white);
+}
+
+/* MOBIL – FÆLLES HEADER PÅ ALLE SIDER */
+
+@media (max-width: 800px) {
+  .header {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+  }
+
+  .header > .logo {
+    margin-right: auto !important;
+  }
+
+  /* KURV – først */
+  .header > #header-cart-toggle {
+    order: 2 !important;
+    position: static !important;
+    margin: 0 5px 0 0 !important;
+    transform: none !important;
+  }
+
+  /* BURGERMENU – helt til højre */
+  .header > .menu-button {
+    order: 3 !important;
+    position: static !important;
+    margin: 0 15px 0 0 !important;
+    transform: none !important;
+  }
+}
