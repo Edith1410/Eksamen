@@ -1,6 +1,23 @@
+/* GENEREL */
 body {
   background-color: #faf9f6;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
 }
+
+h1 {
+  font-size: 35px;
+}
+
+h2 {
+  font-size: 25px;
+}
+
+p {
+  font-size: 15px;
+}
+
+/* FOOTER */
 footer {
   background-color: #0b294b;
   a {
@@ -11,6 +28,7 @@ footer {
     text-decoration: underline;
   }
 }
+
 /* Desktop and mobile */
 .header {
   position: fixed;
@@ -25,6 +43,7 @@ footer {
 body {
   padding-top: 80px;
 }
+
 @media (max-width: 800px) {
   header {
     background-color: #f4f1ee;
@@ -39,43 +58,86 @@ body {
   body {
     padding-top: 70px;
   }
-  h1,
-  h2,
-  p {
-    text-align: center;
-  }
-  /* header video */
-  .video-container {
-    width: 100%;
-    height: 70vh;
-    overflow: hidden;
+
+  h1 {
+    font-size: 25px;
   }
 
-  .video-container video {
-    position: absolute;
-    /* inset: 0; */
-    max-width: 100%;
-    max-height: 100%;
-    object-fit: cover;
-  }
-
-  .text-overlay {
-    position: absolute;
-    top: 30%;
-    left: 7%;
-    color: white;
-    width: 320px;
-  }
-
-  .text-overlay h1 {
-    font-size: 50px;
-    margin-bottom: 15px;
-  }
-
-  .text-overlay p {
+  h2 {
     font-size: 20px;
-    margin-bottom: 20px;
   }
+
+  p {
+    font-size: 13px;
+  }
+
+  /* FILTER KNAPPER PÅ SHOP & COLLECTION */
+  * filter knap */ .filter-container {
+    position: relative;
+    width: 100%;
+  }
+
+  .filter-button {
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #0b294b;
+    color: #faf9f7;
+    font-size: 10px;
+
+    width: 100px;
+    padding: 8px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    cursor: pointer;
+  }
+
+  #filterArrow {
+    font-size: 10px;
+  }
+
+  .filter-dropdown {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    padding: 0 10px;
+    transition:
+      max-height 0.35s ease,
+      opacity 0.25s ease,
+      padding 0.35s ease;
+    background: #faf9f7;
+  }
+
+  .filter-dropdown.open {
+    max-height: 300px;
+    opacity: 1;
+    padding: 10px;
+  }
+
+  .filter-option {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    padding: 10px 0;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    cursor: pointer;
+  }
+
+  .filter-option.active {
+    font-weight: bold;
+  }
+
+  .filter-option:hover {
+    opacity: 0.5;
+  }
+
   footer {
     h2,
     p,
@@ -237,6 +299,7 @@ body {
   }
 }
 
+/* COMPUTER */
 @media (min-width: 800px) {
   .header {
     height: 90px;
@@ -245,6 +308,72 @@ body {
   body {
     padding-top: 90px;
   }
+
+  /* FILTER KNAPPER PÅ SHOP & COLLECTION */
+  * filter knap */ .filter-container {
+    position: relative;
+    width: 100%;
+  }
+
+  .filter-button {
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #0b294b;
+    color: #faf9f7;
+    width: 115px;
+    padding: 10px 10px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    margin-left: 5px;
+    cursor: pointer;
+  }
+
+  #filterArrow {
+    font-size: 20px;
+  }
+
+  .filter-dropdown {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    padding: 0 10px;
+    transition:
+      max-height 0.35s ease,
+      opacity 0.25s ease,
+      padding 0.35s ease;
+    background: #faf9f7;
+  }
+
+  .filter-dropdown.open {
+    max-height: 300px;
+    opacity: 1;
+    padding: 10px;
+  }
+
+  .filter-option {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    padding: 10px 0;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    cursor: pointer;
+  }
+
+  .filter-option.active {
+    font-weight: bold;
+  }
+
+  .filter-option:hover {
+    opacity: 0.5;
+  }
+
   footer {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr;
@@ -407,23 +536,23 @@ body {
    Mere specifikke regler kan tilsidesætte den generelle knapstyling ovenfor. */
 #cart-section button,
 #cart-section .button {
-    font-family: inherit;
-    font-size: 12px;
-    letter-spacing: 1.5px;
-    text-transform: uppercase; /* Viser knappeteksten med store bogstaver. */
-    padding: 12px 24px;
-    border: 1px solid var(--color-black);
-    background: transparent;
-    color: var(--color-black);
-    cursor: pointer;
-    transition: all 0.3s ease; /* Gør ændringer i styling glidende over 0,3 sekunder. */
+  font-family: inherit;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase; /* Viser knappeteksten med store bogstaver. */
+  padding: 12px 24px;
+  border: 1px solid var(--color-black);
+  background: transparent;
+  color: var(--color-black);
+  cursor: pointer;
+  transition: all 0.3s ease; /* Gør ændringer i styling glidende over 0,3 sekunder. */
 }
 
 /* Hover-effekt på knapper i indkøbskurven. */
 #cart-section button:hover,
 #cart-section .button:hover {
-    background: var(--color-black);
-    color: var(--color-white);
+  background: var(--color-black);
+  color: var(--color-white);
 }
 
 /* MOBIL – FÆLLES HEADER PÅ ALLE SIDER */
