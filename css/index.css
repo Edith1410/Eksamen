@@ -17,9 +17,7 @@ body {
   .explore {
     display: block;
     margin: 0 auto;
-
     font-size: 10px;
-
     background-color: #0b294b;
     color: white;
     border: none;
@@ -30,7 +28,6 @@ body {
     background-color: #0b294b;
     color: white;
     border: none;
-
     font-size: 10px;
     padding: 10px;
   }
@@ -38,27 +35,46 @@ body {
   /* HEADER – MOBIL */
   .header {
     position: absolute;
+    top: 0;
+    left: 0;
     width: 100%;
     display: flex;
-    justify-content: space-between;
+    justify-content: flex-start;
     align-items: center;
     box-sizing: border-box;
     z-index: 100;
+    padding: 0 15px;
   }
 
   /* LOGO */
-  .logo {
+  .header > .logo {
     display: block;
     width: 120px;
+    margin-right: auto;
   }
 
   /* BURGER MENU */
-  .menu-button {
+  .header > .menu-button {
+    order: 2;
     font-size: 1.8rem;
     background: none;
     border: none;
     cursor: pointer;
     padding: 10px;
+    margin: 0 5px 0 0;
+    color: #0b294b;
+  }
+
+  /* KURV */
+  .header > .header-cart {
+    order: 3;
+    margin: 0;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: none;
     color: #0b294b;
   }
 
@@ -225,7 +241,7 @@ body {
     object-fit: cover;
   }
 
-  /* GIFT SEKTION*/
+  /* GIFT SEKTION */
   .gift-sektion {
     margin-top: 30px;
   }
@@ -246,7 +262,7 @@ body {
     flex-direction: column-reverse;
   }
 
-  /* Video  */
+  /* VIDEO */
   video {
     width: 100%;
     margin-top: 30px;
@@ -261,12 +277,10 @@ body {
   }
 
   /* KNAPPER */
-
   .explore {
     display: block;
     margin: 0 auto;
     font-size: 13px;
-
     background-color: #0b294b;
     color: white;
     border: none;
@@ -277,7 +291,6 @@ body {
     background-color: #0b294b;
     color: white;
     border: none;
-
     font-size: 13px;
     padding: 15px;
   }
@@ -303,6 +316,7 @@ body {
     grid-column: 1;
     justify-self: start;
   }
+
   .menu {
     grid-column: 2;
     justify-self: center;
@@ -310,6 +324,7 @@ body {
     padding: 0;
     position: static;
   }
+
   #kurvimg {
     position: absolute;
     right: 20px;
@@ -333,7 +348,6 @@ body {
 
   .menu nav ul {
     display: flex;
-
     gap: 30px;
     list-style: none;
   }
@@ -454,7 +468,6 @@ body {
   }
 
   /* GIFT SEKTION */
-
   .gift-sektion {
     margin-top: 30px;
   }
@@ -471,7 +484,6 @@ body {
   }
 
   /* ABOUT SEKTION */
-
   .about-sektion {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -486,5 +498,36 @@ body {
   video {
     width: 100%;
     grid-column: 1;
+  }
+}
+
+
+/* MOBIL – PLACERING AF HEADERENS ELEMENTER */
+
+@media (max-width: 800px) {
+  .header {
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+  }
+
+  .header > .logo {
+    margin-right: auto !important;
+  }
+
+  /* KURV – kommer først */
+  .header > #header-cart-toggle {
+    order: 2 !important;
+    position: static !important;
+    margin: 0 5px 0 0 !important;
+    transform: none !important;
+  }
+
+  /* BURGERMENU – helt til højre */
+  .header > .menu-button {
+    order: 3 !important;
+    position: static !important;
+    margin: 0 15px 0 0 !important;
+    transform: none !important;
   }
 }
