@@ -1,0 +1,374 @@
+
+/* PRODUKTSIDE */
+
+#produkt {
+  width: 100%;
+}
+
+.product-details {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 60px;
+  max-width: 1400px;
+  margin: 40px auto;
+  padding: 20px 5%;
+  box-sizing: border-box;
+}
+
+/* PRODUKTBILLEDE */
+
+.product-details img {
+  display: block;
+  width: 100%;
+  height: 700px;
+  object-fit: contain;
+}
+
+/* PRODUKTINFORMATION */
+
+.product-info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  text-align: left;
+  color: #0B294B;
+  width: 100%;
+}
+
+.product-info h1 {
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 20px;
+}
+
+.product-info p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+/* ADD TO CART */
+
+#add-to-cart {
+  background-color: #0B294B;
+  color: #FAF9F6;
+  width: 275px;
+  height: 55px;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+}
+
+/* PRODUCT ACCORDIONS */
+
+.product-accordions {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 500px;
+  margin-top: 40px;
+  gap: 20px;
+  color: #0B294B;
+}
+
+.product-accordion {
+  width: 100%;
+  border-bottom: 1px solid #D5D5D5;
+  padding-bottom: 15px;
+}
+
+.product-accordion summary {
+  list-style: none;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  font-size: 16px;
+  text-align: left;
+  color: #0B294B;
+}
+
+.product-accordion summary::-webkit-details-marker {
+  display: none;
+}
+
+.product-accordion summary:focus-visible {
+  outline: 2px solid #0B294B;
+  outline-offset: 4px;
+}
+
+.accordion-content {
+  margin-top: 15px;
+  font-size: 14px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.accordion-content p {
+  margin: 0;
+}
+
+/* MOBIL */
+
+@media (max-width: 767px) {
+
+  .product-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+    margin: 20px auto;
+    padding: 15px 25px;
+  }
+
+  .product-details img {
+    width: 100%;
+    height: auto;
+    max-height: 550px;
+    object-fit: contain;
+  }
+
+  .product-info {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    width: 100%;
+  }
+
+  .product-info h1 {
+    font-size: 27px;
+    margin-bottom: 15px;
+  }
+
+  .product-info p {
+    font-size: 18px;
+    margin-bottom: 15px;
+  }
+
+  #add-to-cart {
+    width: 80%;
+    max-width: 300px;
+    margin: 15px auto 20px;
+  }
+
+  /* HARMONIKA PÅ MOBIL */
+
+  .product-accordions {
+    max-width: 100%;
+    margin-top: 35px;
+    gap: 20px;
+  }
+
+  .product-accordion summary {
+    font-size: 14px;
+    text-align: center;
+  }
+
+  .accordion-content {
+    font-size: 13px;
+    text-align: center;
+  }
+}
+
+
+/* CARE GUIDE TYPOGRAFI */
+
+.product-accordion .accordion-content h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 3px;
+  line-height: 1.3;
+}
+
+.product-accordion .accordion-content p {
+  font-size: 12px;
+  line-height: 1.5;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+
+/* YOU MAY ALSO LIKE */
+
+.recommendations {
+  width: 100%;
+  max-width: 1400px;
+  margin: 100px auto 80px;
+  padding: 40px 5%;
+  box-sizing: border-box;
+}
+
+.recommendations h2 {
+  text-align: center;
+  font-size: 30px;
+  font-weight: 400;
+  color: #0B294B;
+  margin-bottom: 55px;
+}
+
+.carousel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.related-products {
+  display: flex;
+  gap: 30px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  width: 100%;
+}
+
+.related-products::-webkit-scrollbar {
+  display: none;
+}
+
+.related-card {
+  flex: 0 0 calc((100% - 60px) / 3);
+  min-width: 0;
+  text-decoration: none;
+  color: #0B294B;
+  scroll-snap-align: start;
+}
+
+.related-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+}
+
+.related-card h3 {
+  font-size: 16px;
+  font-weight: 400;
+  margin: 15px 0 5px;
+}
+
+.related-card p {
+  font-size: 14px;
+  margin: 0;
+}
+
+.carousel-arrow {
+  flex-shrink: 0;
+  background: transparent;
+  border: none;
+  color: #0B294B;
+  font-size: 35px;
+  cursor: pointer;
+  padding: 5px;
+}
+
+/* MOBIL */
+
+@media (max-width: 767px) {
+  .recommendations {
+    margin: 60px auto;
+    padding: 30px 20px;
+  }
+
+  .recommendations h2 {
+    font-size: 22px;
+    margin-bottom: 30px;
+  }
+
+  .carousel-wrapper {
+    gap: 8px;
+  }
+
+  .related-products {
+    gap: 15px;
+  }
+
+  .related-card {
+    flex: 0 0 75%;
+  }
+
+  .carousel-arrow {
+    font-size: 25px;
+  }
+}
+
+/* PRODUKTER I YOU MAY ALSO LIKE */
+
+.related-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.related-card h3 {
+  width: 100%;
+  margin: 12px 0 4px;
+  text-align: left;
+}
+
+.related-card p {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  line-height: 1.4;
+}
+
+/* SIZE SELECTION */
+
+.size-selection {
+  width: 275px;
+  margin-top: 15px;
+  color: #0B294B;
+}
+
+.size-title {
+  font-size: 14px !important;
+  margin-bottom: 10px !important;
+}
+
+.size-buttons {
+  display: flex;
+  gap: 7px;
+  width: 275px;
+}
+
+.size-button {
+  flex: 1;
+  min-width: 0;
+  height: 40px;
+  background: transparent;
+  border: 1px solid #0B294B;
+  color: #0B294B;
+  font-size: 11px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.size-button:hover,
+.size-button.active {
+  background: #0B294B;
+  color: #FAF9F6;
+}
+
+/* MOBILE */
+
+@media (max-width: 767px) {
+  .size-selection {
+    width: 80%;
+    max-width: 275px;
+  }
+
+  .size-buttons {
+    width: 100%;
+    gap: 7px;
+  }
+
+  .size-button {
+    height: 38px;
+    font-size: 10px;
+  }
+}

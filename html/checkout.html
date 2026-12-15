@@ -1,102 +1,116 @@
+
 <!doctype html>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>FRAGMA | Cart</title>
 
-    <link rel="stylesheet" href="../css/checkout.css" />
+    <title>FRAGMA | Checkout</title>
+
     <link rel="stylesheet" href="../css/general.css" />
-    <link rel="stylesheet" href="../css/index.css" />
+    <link rel="stylesheet" href="../css/checkout.css" />
     <link rel="stylesheet" href="../css/cart.css" />
   </head>
-  <header class="header">
-    <img class="logo" src="../billeder.forside/Logo-u.-baggrund-navy-kopi.webp" alt="FRAGMA i navy blåt logo " />
 
-    <button class="menu-button" aria-controls="menu-dialog">
-      ☰
-      <span class="sr-only">Åbn menu</span
-      ><!-- kun til skærmlæsere -->
-    </button>
-    <dialog id="menu-dialog" class="menu">
-      <button class="close-button">✕</button>
-      <nav>
-        <ul>
-          <li><a href="../html/index.html">HOME</a></li>
-
-          <li class="shop-menu">
-            <!-- SHOP link til desktop -->
-            <a href="../html/shop.html" class="shop-desktop"> SHOP </a>
-
-            <!-- SHOP knap til mobil -->
-            <button class="shop-toggle" aria-expanded="false" aria-controls="shop-submenu">
-              SHOP
-              <span class="shop-arrow">⌄</span>
-            </button>
-
-            <!-- Undermenu -->
-            <ul class="shop-submenu" id="shop-submenu">
-              <li><a href="../html/shop.html">ALL PRODUCTS</a></li>
-              <li><a href="../html/shop.html#rings">RINGS</a></li>
-              <li><a href="../html/shop.html#earrings">EARRINGS</a></li>
-              <li><a href="../html/shop.html#bracelet">BRACELET</a></li>
-              <li><a href="../html/shop.html#necklace">NECKLACE</a></li>
-            </ul>
-          </li>
-
-          <li class="shop-menu">
-            <!-- Shop knap til desktop -->
-            <a href="../html/collection.html" class="shop-desktop">COLLECTIONS</a>
-
-            <!-- Shop knap til mobil -->
-            <button class="shop-toggle" aria-expanded="false" aria-controls="collection-submenu">
-              COLLECTIONS
-              <span class="shop-arrow">⌄</span>
-            </button>
-
-            <!-- Undermenu -->
-            <ul class="shop-submenu" id="collection-submenu">
-              <li><a href="../html/collection.html">INTO THE UNKOWN</a></li>
-              <li><a href="">COMMING SOON</a></li>
-            </ul>
-          </li>
-
-          <li><a href="../html/about.html">ABOUT</a></li>
-        </ul>
-      </nav>
-     
-    </dialog>
-          <!-- Indkøbskurv -->
-        <button
-          type="button"
-          id="header-cart-toggle"
-          class="header-cart"
-          aria-label="Åbn indkøbskurv"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="21"
-            height="21"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <circle cx="9" cy="21" r="1"></circle>
-            <circle cx="20" cy="21" r="1"></circle>
-            <path
-              d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
-            ></path>
-          </svg>
-
-          <span id="header-cart-count">0</span>
-        </button>
-  </header>
   <body>
+
+    <header class="header">
+      <img
+        class="logo"
+        src="../billeder.forside/Logo-u.-baggrund-navy-kopi.webp"
+        alt="FRAGMA logo"
+      />
+
+      <button class="menu-button" aria-controls="menu-dialog">
+        ☰
+        <span class="sr-only">Åbn menu</span>
+      </button>
+
+      <dialog id="menu-dialog" class="menu">
+        <button class="close-button">✕</button>
+
+        <nav>
+          <ul>
+            <li><a href="../html/index.html">HOME</a></li>
+
+            <li class="shop-menu">
+              <a href="../html/shop.html" class="shop-desktop">SHOP</a>
+
+              <button
+                class="shop-toggle"
+                aria-expanded="false"
+                aria-controls="shop-submenu"
+              >
+                SHOP <span class="shop-arrow">⌄</span>
+              </button>
+
+              <ul class="shop-submenu" id="shop-submenu">
+                <li><a href="../html/shop.html">ALL PRODUCTS</a></li>
+                <li><a href="../html/shop.html#rings">RINGS</a></li>
+                <li><a href="../html/shop.html#earrings">EARRINGS</a></li>
+                <li><a href="../html/shop.html#bracelet">BRACELET</a></li>
+                <li><a href="../html/shop.html#necklace">NECKLACE</a></li>
+              </ul>
+            </li>
+
+            <li class="shop-menu">
+              <a href="../html/collection.html" class="shop-desktop">
+                COLLECTIONS
+              </a>
+
+              <button
+                class="shop-toggle"
+                aria-expanded="false"
+                aria-controls="collection-submenu"
+              >
+                COLLECTIONS <span class="shop-arrow">⌄</span>
+              </button>
+
+              <ul class="shop-submenu" id="collection-submenu">
+                <li>
+                  <a href="../html/collection.html">INTO THE UNKNOWN</a>
+                </li>
+                <li><a href="">COMING SOON</a></li>
+              </ul>
+            </li>
+
+            <li><a href="../html/about.html">ABOUT</a></li>
+          </ul>
+        </nav>
+      </dialog>
+
+      <button
+        type="button"
+        id="header-cart-toggle"
+        class="header-cart"
+        aria-label="Åbn indkøbskurv"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="21"
+          height="21"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path
+            d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+          ></path>
+        </svg>
+
+        <span id="header-cart-count">0</span>
+      </button>
+    </header>
+
     <main class="checkout-container">
+
+      <!-- CART -->
       <section class="cart section">
         <h2>CART</h2>
 
@@ -105,59 +119,55 @@
           <p id="cart-total-top">0 DKK</p>
         </div>
 
-        <!-- produkt container -->
-
         <div id="cart-items">
-          <!-- js indsætter produkt her -->
+          <!-- Produkterne indsættes via checkout.js -->
         </div>
       </section>
 
+      <!-- ADD ON SERVICES -->
       <section class="addon-section">
         <h2>ADD ON SERVICES</h2>
 
-        <div class="addon-section">
-          <p>GIFT WRAPPING (FROM 29 DKK)</p>
+        <div class="addon-item">
+          <p>GIFT WRAPPING (29 DKK)</p>
           <button id="gift-wrapping">ADD</button>
         </div>
       </section>
 
-      <!-- ordreoversigt -->
-
+      <!-- ORDER SUMMARY -->
       <section class="order-section">
         <h2>YOUR ORDER</h2>
 
         <div class="order-line">
           <span>SUBTOTAL</span>
-
           <span id="subtotal">0 DKK</span>
         </div>
 
         <div class="order-line">
           <span>DELIVERY</span>
-
           <span>FREE</span>
         </div>
 
         <div class="order-line">
           <strong>TOTAL</strong>
-
           <strong id="total">0 DKK</strong>
         </div>
       </section>
 
-      <!-- betal -->
-
-      <selection class="payment-section">
+      <!-- PAYMENT -->
+      <section class="payment-section">
         <button class="pay-button">PAY NOW</button>
 
         <p>OR</p>
 
-        <button class="apple-pay">Apple pay</button>
-      </selection>
+        <button class="apple-pay">Apple Pay</button>
+      </section>
+
     </main>
 
-    <script src="js/cart.js"></script>
-    <script src="../forside.js/forside.js"></script>
+    <script src="../js/cart.js"></script>
     <script src="../js/burger.js"></script>
+    <script src="../js/checkout.js"></script>
+
   </body>
 </html>

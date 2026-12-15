@@ -1,26 +1,69 @@
-.product-details {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  min-height: 100px;
-}
-#cart {
+
+
+/* ADD TO CART KNAP */
+
+#add-to-cart {
   background-color: #0b294b;
   color: #faf9f6;
-  height: 34px;
-  width: 221px;
-  margin: 1px;
+  height: 55px;
+  width: 275px;
+  margin: 20px 0 0 0;
   padding: 5px;
   border: none;
-  justify-content: center;
-  align-items: center;
+  cursor: pointer;
+  display: block;
+  font-size: 16px;
+  transition: opacity 0.3s ease;
 }
 
-@media (max-width: 800px) {
-  img {
-    max-width: 100%;
-    padding: 10px;
-    margin: 10px;
+#add-to-cart:hover {
+  opacity: 0.85;
+}
+
+/* TILBAGEKNAP */
+
+#tilbageknap {
+  background: transparent;
+  color: #0b294b;
+  border: none;
+  cursor: pointer;
+  padding: 10px 30px;
+  font-size: 18px;
+}
+
+/* MOBIL */
+
+@media (max-width: 767px) {
+  #add-to-cart {
+    width: 80%;
+    max-width: 300px;
+    margin: 15px auto 20px;
   }
+
+  #tilbageknap {
+    padding: 10px 20px;
+  }
+
+  .product-details img {
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+}
+
+.product-accordion .accordion-content {
+  font-size: 13px;
+  line-height: 1.7;
+  text-align: left;
+}
+
+.product-accordion .accordion-content h3 {
+  font-size: 14px;
+  font-weight: 600;
+  margin-top: 15px;
+  margin-bottom: 5px;
+}
+
+.product-accordion .accordion-content p {
+  margin-bottom: 10px;
 }

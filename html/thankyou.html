@@ -4,10 +4,106 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>FRAGMA | Thank You</title>
+     <link rel="stylesheet" href="../css/general.css" />
+    <link rel="stylesheet" href="../css/checkout.css" />
+    <link rel="stylesheet" href="../css/cart.css" />
 
     <link rel="stylesheet" href="../css/thankyou.css" />
-    <link rel="stylesheet" href="../css/cart.css" />
+   
   </head>
+  <header class="header">
+      <img
+        class="logo"
+        src="../billeder.forside/Logo-u.-baggrund-navy-kopi.webp"
+        alt="FRAGMA logo"
+      />
+
+      <button class="menu-button" aria-controls="menu-dialog">
+        ☰
+        <span class="sr-only">Åbn menu</span>
+      </button>
+
+      <dialog id="menu-dialog" class="menu">
+        <button class="close-button">✕</button>
+
+        <nav>
+          <ul>
+            <li><a href="../html/index.html">HOME</a></li>
+
+            <li class="shop-menu">
+              <a href="../html/shop.html" class="shop-desktop">SHOP</a>
+
+              <button
+                class="shop-toggle"
+                aria-expanded="false"
+                aria-controls="shop-submenu"
+              >
+                SHOP <span class="shop-arrow">⌄</span>
+              </button>
+
+              <ul class="shop-submenu" id="shop-submenu">
+                <li><a href="../html/shop.html">ALL PRODUCTS</a></li>
+                <li><a href="../html/shop.html#rings">RINGS</a></li>
+                <li><a href="../html/shop.html#earrings">EARRINGS</a></li>
+                <li><a href="../html/shop.html#bracelet">BRACELET</a></li>
+                <li><a href="../html/shop.html#necklace">NECKLACE</a></li>
+              </ul>
+            </li>
+
+            <li class="shop-menu">
+              <a href="../html/collection.html" class="shop-desktop">
+                COLLECTIONS
+              </a>
+
+              <button
+                class="shop-toggle"
+                aria-expanded="false"
+                aria-controls="collection-submenu"
+              >
+                COLLECTIONS <span class="shop-arrow">⌄</span>
+              </button>
+
+              <ul class="shop-submenu" id="collection-submenu">
+                <li>
+                  <a href="../html/collection.html">INTO THE UNKNOWN</a>
+                </li>
+                <li><a href="">COMING SOON</a></li>
+              </ul>
+            </li>
+
+            <li><a href="../html/about.html">ABOUT</a></li>
+          </ul>
+        </nav>
+      </dialog>
+
+      <button
+        type="button"
+        id="header-cart-toggle"
+        class="header-cart"
+        aria-label="Åbn indkøbskurv"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="21"
+          height="21"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="1.5"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          aria-hidden="true"
+        >
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path
+            d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+          ></path>
+        </svg>
+
+        <span id="header-cart-count">0</span>
+      </button>
+    </header>
   <body>
     <!-- thank you page -->
 
@@ -42,11 +138,20 @@
       <section class="thankyou-actions">
         <a href="shop.html" class="continue-shopping"> CONTINUE SHOPPING </a>
 
-        <a href="#" class="see-order"> See your order </a>
+       <details class="order-accordion">
+  <summary>See your order</summary>
+
+  <div id="order-summary" class="order-summary">
+  </div>
+</details>
       </section>
     </main>
      <script src="../js/cart.js"></script>
       <script src="../forside.js/forside.js"></script>
       <script src="../js/burger.js"></script>
+      <script src="../js/thankyou.js"></script>
+   
+   
+    <script src="../js/checkout.js"></script>
   </body>
 </html>
