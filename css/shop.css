@@ -2,6 +2,7 @@ img {
   max-width: 100%;
 }
 
+/* MOBIL */
 @media (max-width: 800px) {
   .products {
     display: grid;
@@ -34,7 +35,9 @@ img {
   }
 }
 
+/* COMPUTER */
 @media (min-width: 800px) {
+  /* SHOP & COLLECTIONS PRODUKT INFO*/
   .products {
     display: grid;
     grid-template-columns: 1fr 1fr 1fr 1fr;
@@ -63,5 +66,50 @@ img {
     margin: 0;
     text-align: left;
     font-size: 12px;
+  }
+
+  /* COLLECTION */
+  .video-container video {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+  }
+
+  /* OVERLAY PÅ VIDEO */
+
+  .text-overlay {
+    position: absolute;
+    top: 250px;
+    margin-left: 150px;
+    color: white;
+  }
+
+  .about-collection {
+    text-align: center;
+    margin: 50px;
+    margin-left: 300px;
+    margin-right: 300px;
+
+    h2 {
+      margin: 50px;
+    }
+  }
+
+  /* BILLEDE SEKTION */
+
+  .collection-sektion {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .collection-sektion img {
+    width: 300px;
+    height: 250px;
+  }
+
+  .comming-soon {
+    opacity: 15%;
   }
 }
