@@ -2,8 +2,22 @@
 body {
   background-color: #faf9f6;
   margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
 }
 
+h1 {
+  font-size: 35px;
+}
+
+h2 {
+  font-size: 25px;
+}
+
+p {
+  font-size: 15px;
+}
+
+/* FILTER KNAPPER PÅ SHOP & COLLECTION */
 * filter knap */ .filter-container {
   position: relative;
   width: 100%;
@@ -68,6 +82,7 @@ body {
   opacity: 0.5;
 }
 
+/* FOOTER*/
 footer {
   background-color: #0b294b;
   a {
@@ -78,6 +93,7 @@ footer {
     text-decoration: underline;
   }
 }
+
 /* Desktop and mobile */
 .header {
   position: fixed;
