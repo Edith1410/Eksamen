@@ -17,73 +17,6 @@ p {
   font-size: 15px;
 }
 
-/* FILTER KNAPPER PÅ SHOP & COLLECTION */
-* filter knap */ .filter-container {
-  position: relative;
-  width: 100%;
-}
-
-.filter-button {
-  border: none;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-
-  background-color: #0b294b;
-  color: #faf9f7;
-  font-size: 10px;
-
-  width: 100px;
-  padding: 8px;
-  margin-top: 15px;
-  margin-bottom: 5px;
-  cursor: pointer;
-}
-
-#filterArrow {
-  font-size: 10px;
-}
-
-.filter-dropdown {
-  display: flex;
-  flex-direction: column;
-  gap: 0;
-  max-height: 0;
-  overflow: hidden;
-  opacity: 0;
-  padding: 0 10px;
-  transition:
-    max-height 0.35s ease,
-    opacity 0.25s ease,
-    padding 0.35s ease;
-  background: #faf9f7;
-}
-
-.filter-dropdown.open {
-  max-height: 300px;
-  opacity: 1;
-  padding: 10px;
-}
-
-.filter-option {
-  background: transparent;
-  border: none;
-  border-bottom: 1px solid #ddd;
-  text-align: left;
-  padding: 10px 0;
-  font-family: Georgia, serif;
-  font-size: 17px;
-  cursor: pointer;
-}
-
-.filter-option.active {
-  font-weight: bold;
-}
-
-.filter-option:hover {
-  opacity: 0.5;
-}
-
 /* FOOTER */
 footer {
   background-color: #0b294b;
@@ -136,6 +69,73 @@ body {
 
   p {
     font-size: 13px;
+  }
+
+  /* FILTER KNAPPER PÅ SHOP & COLLECTION */
+  * filter knap */ .filter-container {
+    position: relative;
+    width: 100%;
+  }
+
+  .filter-button {
+    border: none;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: #0b294b;
+    color: #faf9f7;
+    font-size: 10px;
+
+    width: 100px;
+    padding: 8px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    cursor: pointer;
+  }
+
+  #filterArrow {
+    font-size: 10px;
+  }
+
+  .filter-dropdown {
+    display: flex;
+    flex-direction: column;
+    gap: 0;
+    max-height: 0;
+    overflow: hidden;
+    opacity: 0;
+    padding: 0 10px;
+    transition:
+      max-height 0.35s ease,
+      opacity 0.25s ease,
+      padding 0.35s ease;
+    background: #faf9f7;
+  }
+
+  .filter-dropdown.open {
+    max-height: 300px;
+    opacity: 1;
+    padding: 10px;
+  }
+
+  .filter-option {
+    background: transparent;
+    border: none;
+    border-bottom: 1px solid #ddd;
+    text-align: left;
+    padding: 10px 0;
+    font-family: Georgia, serif;
+    font-size: 17px;
+    cursor: pointer;
+  }
+
+  .filter-option.active {
+    font-weight: bold;
+  }
+
+  .filter-option:hover {
+    opacity: 0.5;
   }
 
   footer {
