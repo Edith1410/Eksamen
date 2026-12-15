@@ -1,103 +1,124 @@
-
 * {
-    box-sizing: border-box;
+  box-sizing: border-box;
 }
 
 html {
-    scroll-behavior: smooth;
+  scroll-behavior: smooth;
 }
 
 body {
-    margin: 0;
-    background-color: #FAF9F6;
-    overflow-x: hidden;
-    font-family: Arial, sans-serif;
-    color: #000000;
+  margin: 0;
+  background-color: #faf9f6;
+  overflow-x: hidden;
+  font-family: Arial, sans-serif;
+  color: #000000;
 }
 
 img {
-    display: block;
-    max-width: 100%;
+  display: block;
+  max-width: 100%;
 }
-
 
 /* ========================================
    FÆLLES TYPOGRAFI
 ======================================== */
 
 h1 {
-    font-size: 28px;
-    font-weight: 400;
-    line-height: 1.3;
-    margin: 0 0 30px;
-    text-align: center;
+  font-size: 28px;
+  font-weight: 400;
+  line-height: 1.3;
+  margin: 0 0 30px;
+  text-align: center;
 }
 
 h2 {
-    font-size: 22px;
-    font-weight: 400;
-    line-height: 1.4;
-    margin: 0 0 20px;
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0 0 20px;
 }
 
 h3 {
-    font-size: 18px;
-    font-weight: 400;
-    line-height: 1.4;
-    margin: 0 0 20px;
+  font-size: 18px;
+  font-weight: 400;
+  line-height: 1.4;
+  margin: 0 0 20px;
 }
 
 p {
-    font-size: 16px;
-    font-weight: 400;
-    line-height: 1.6;
-    margin: 0 0 15px;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0 0 15px;
 }
-
 
 /* ========================================
    STICKY HEADER
 ======================================== */
 
 .main-header {
-    position: sticky;
-    top: 0;
-    width: 100%;
-    z-index: 1000;
-    background-color: #F4F1EE;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #f4f1ee;
 }
 
 .navigation {
-    display: flex;
-    justify-content: space-between;
-    align-items: stretch;
-    width: 100%;
-    min-height: 60px;
-    background-color: #F4F1EE;
+  display: flex;
+  justify-content: space-between;
+  align-items: stretch;
+  width: 100%;
+  min-height: 60px;
+  background-color: #f4f1ee;
 }
 
 .nav-link {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex: 1;
-    min-width: 0;
-    min-height: 60px;
-    padding: 10px 5px;
-    color: #0B294B;
-    background-color: transparent;
-    text-decoration: none;
-    font-size: 13px;
-    font-weight: 600;
-    text-align: center;
-    transition: background-color 0.3s ease, color 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex: 1;
+  min-width: 0;
+  min-height: 60px;
+  padding: 10px 5px;
+  color: #0b294b;
+  background-color: transparent;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 600;
+  text-align: center;
+  transition:
+    background-color 0.3s ease,
+    color 0.3s ease;
 }
 
 .navigation a.active {
-    background-color: #102A46;
-    color: #FFFFFF;
+  background-color: #102a46;
+  color: #ffffff;
 }
 
+.main-header {
+  position: sticky;
+  top: 80px; /* Same height as .header */
+  z-index: 900;
+  width: 100%;
+  background: #faf9f6;
+}
+
+.navigation {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  min-height: 60px;
+  align-items: center;
+}
+
+/* Prevent anchors from hiding beneath the two headers */
+#founder,
+#fragma,
+#inspiration {
+  scroll-margin-top: 140px;
+}
 
 /* ========================================
    SCROLL OFFSET
@@ -106,138 +127,130 @@ p {
 #founder,
 #fragma,
 #inspiration {
-    scroll-margin-top: 60px;
+  scroll-margin-top: 60px;
 }
-
 
 /* ========================================
    WHO ARE WE
 ======================================== */
 
 .aboutus {
-    width: 100%;
-    max-width: 740px;
-    margin: 0 auto;
-    padding: 60px 20px;
-    text-align: center;
+  width: 100%;
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
 }
-
 
 /* ØVERSTE BILLEDER */
 
 .about-images {
-    display: flex;
-    justify-content: center;
-    align-items: flex-start;
-    gap: 10px;
-    width: 100%;
-    max-width: 500px;
-    margin: 30px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 10px;
+  width: 100%;
+  max-width: 500px;
+  margin: 30px auto 0;
 }
 
 .about-images img {
-    flex: 1 1 0;
-    min-width: 0;
-    width: 0;
-    height: auto;
-    object-fit: contain;
+  flex: 1 1 0;
+  min-width: 0;
+  width: 0;
+  height: auto;
+  object-fit: contain;
 }
-
 
 /* ABOUT US TEKST */
 
 .aboutustekst {
-    width: 100%;
-    max-width: 700px;
-    margin: 0 auto;
-    padding: 60px 0 0;
-    text-align: center;
+  width: 100%;
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 60px 0 0;
+  text-align: center;
 }
-
 
 /* ========================================
    WHAT IS FRAGMA – MOBILE FIRST
 ======================================== */
 
 .whatisfragma {
-    display: flex;
-    flex-direction: column;
-    width: 100%;
-    max-width: 740px;
-    margin: 0 auto;
-    padding: 60px 20px;
-    text-align: center;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
 }
 
 .whatisfragma1 {
-    width: 100%;
-    max-width: 550px;
-    margin: 0 auto;
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto;
 }
 
 /* H2 OG PARAGRAFFER VENSTRESTILLES */
 
 .whatisfragma1 h2,
 .whatisfragma1 p {
-    text-align: left;
+  text-align: left;
 }
-
 
 /* ========================================
    FRAGMA BILLEDER – KVADRATER
 ======================================== */
 
 .fragmaimages {
-    width: 100%;
-    padding: 40px 0 0;
+  width: 100%;
+  padding: 40px 0 0;
 }
 
 .fragmaimg {
-    display: flex;
-    justify-content: center;
-    align-items: stretch;
-    gap: 10px;
-    width: 100%;
-    max-width: 500px;
-    margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 10px;
+  width: 100%;
+  max-width: 500px;
+  margin: 0 auto;
 }
 
 .fragmaimg img {
-    flex: 1 1 0;
-    min-width: 0;
-    width: 0;
-    aspect-ratio: 1 / 1;
-    height: auto;
-    object-fit: cover;
+  flex: 1 1 0;
+  min-width: 0;
+  width: 0;
+  aspect-ratio: 1 / 1;
+  height: auto;
+  object-fit: cover;
 }
-
 
 /* ========================================
    OUR INSPIRATION – MOBILE FIRST
 ======================================== */
 
 .inspiration {
-    width: 100%;
-    max-width: 800px;
-    margin: 0 auto;
-    padding: 60px 20px;
-    text-align: center;
+  width: 100%;
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 60px 20px;
+  text-align: center;
 }
-
 
 /* DE TRE AFSNIT */
 
 .the-man,
 .the-unknown,
 .behind-products {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    width: 100%;
-    max-width: 550px;
-    margin: 0 auto 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 550px;
+  margin: 0 auto 50px;
 }
-
 
 /* TEKSTERNE UNDER BILLEDERNE */
 
@@ -247,285 +260,267 @@ p {
 .the-unknown p,
 .behind-products h3,
 .behind-products p {
-    width: 100%;
-    max-width: 550px;
-    text-align: left;
+  width: 100%;
+  max-width: 550px;
+  text-align: left;
 }
-
 
 /* INSPIRATION BILLEDER */
 
 .the-man img,
 .the-unknown img,
 .behind-products img {
-    width: 100%;
-    aspect-ratio: 4 / 3;
-    object-fit: cover;
-    margin-bottom: 20px;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  margin-bottom: 20px;
 }
-
 
 /* ========================================
    VIDEO SEKTION
 ======================================== */
 
 .fragma-video {
-    width: 100%;
-    text-align: center;
+  width: 100%;
+  text-align: center;
 }
 
 .fragma-video video {
-    width: 100%;
-    height: 80vh;
-    object-fit: cover;
-    display: block;
+  width: 100%;
+  height: 80vh;
+  object-fit: cover;
+  display: block;
 }
-
 
 /* ========================================
    TABLET
 ======================================== */
 
 @media (min-width: 700px) {
+  /* HEADER */
 
-    /* HEADER */
+  .navigation {
+    min-height: 65px;
+  }
 
-    .navigation {
-        min-height: 65px;
-    }
+  .nav-link {
+    min-height: 65px;
+    font-size: 15px;
+    padding: 10px 15px;
+  }
 
-    .nav-link {
-        min-height: 65px;
-        font-size: 15px;
-        padding: 10px 15px;
-    }
+  #founder,
+  #fragma,
+  #inspiration {
+    scroll-margin-top: 65px;
+  }
 
-    #founder,
-    #fragma,
-    #inspiration {
-        scroll-margin-top: 65px;
-    }
+  /* TYPOGRAFI */
 
+  h1 {
+    font-size: 32px;
+  }
 
-    /* TYPOGRAFI */
+  h2 {
+    font-size: 24px;
+  }
 
-    h1 {
-        font-size: 32px;
-    }
+  /* FOUNDER */
 
-    h2 {
-        font-size: 24px;
-    }
+  .aboutus {
+    padding: 80px 30px;
+  }
 
+  .about-images,
+  .fragmaimg {
+    gap: 20px;
+    max-width: 550px;
+  }
 
-    /* FOUNDER */
+  .aboutustekst {
+    padding-top: 80px;
+  }
 
-    .aboutus {
-        padding: 80px 30px;
-    }
+  /* FRAGMA */
 
-    .about-images,
-    .fragmaimg {
-        gap: 20px;
-        max-width: 550px;
-    }
+  .whatisfragma {
+    padding: 80px 30px;
+  }
 
-    .aboutustekst {
-        padding-top: 80px;
-    }
+  .fragmaimages {
+    padding-top: 40px;
+  }
 
+  /* INSPIRATION */
 
-    /* FRAGMA */
+  .inspiration {
+    padding: 80px 30px;
+  }
 
-    .whatisfragma {
-        padding: 80px 30px;
-    }
-
-    .fragmaimages {
-        padding-top: 40px;
-    }
-
-
-    /* INSPIRATION */
-
-    .inspiration {
-        padding: 80px 30px;
-    }
-
-    .the-man,
-    .the-unknown,
-    .behind-products {
-        margin-bottom: 70px;
-    }
+  .the-man,
+  .the-unknown,
+  .behind-products {
+    margin-bottom: 70px;
+  }
 }
-
 
 /* ========================================
    DESKTOP
 ======================================== */
 
 @media (min-width: 1024px) {
+  /* HEADER */
 
-    /* HEADER */
+  .navigation {
+    min-height: 45px;
+  }
 
-    .navigation {
-        min-height: 45px;
-    }
+  .nav-link {
+    min-height: 45px;
+    font-size: 12px;
+  }
 
-    .nav-link {
-        min-height: 45px;
-        font-size: 12px;
-    }
+  #founder,
+  #fragma,
+  #inspiration {
+    scroll-margin-top: 45px;
+  }
 
-    #founder,
-    #fragma,
-    #inspiration {
-        scroll-margin-top: 45px;
-    }
+  /* TYPOGRAFI */
 
+  h1 {
+    font-size: 36px;
+    text-align: center;
+  }
 
-    /* TYPOGRAFI */
+  /* FOUNDER */
 
-    h1 {
-        font-size: 36px;
-        text-align: center;
-    }
+  .aboutus {
+    padding: 100px 20px;
+  }
 
+  .about-images,
+  .fragmaimg {
+    gap: 25px;
+    max-width: 650px;
+  }
 
-    /* FOUNDER */
+  .aboutustekst {
+    padding-top: 100px;
+  }
 
-    .aboutus {
-        padding: 100px 20px;
-    }
-
-    .about-images,
-    .fragmaimg {
-        gap: 25px;
-        max-width: 650px;
-    }
-
-    .aboutustekst {
-        padding-top: 100px;
-    }
-
-
-    /* ====================================
+  /* ====================================
        WHAT IS FRAGMA
        TEKST VENSTRE – BILLEDER HØJRE
     ==================================== */
 
-    .whatisfragma {
-        display: grid;
-        grid-template-columns: 0.9fr 1.1fr;
-        align-items: center;
-        gap: 40px;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 100px 40px;
-    }
+  .whatisfragma {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    align-items: center;
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 40px;
+  }
 
-    .whatisfragma1 {
-        width: 100%;
-        max-width: 550px;
-        margin: 0;
-    }
+  .whatisfragma1 {
+    width: 100%;
+    max-width: 550px;
+    margin: 0;
+  }
 
-    .whatisfragma1 h2,
-    .whatisfragma1 p {
-        text-align: left;
-    }
+  .whatisfragma1 h2,
+  .whatisfragma1 p {
+    text-align: left;
+  }
 
+  /* FRAGMA BILLEDER */
 
-    /* FRAGMA BILLEDER */
+  .fragmaimages {
+    width: 100%;
+    padding: 0;
+  }
 
-    .fragmaimages {
-        width: 100%;
-        padding: 0;
-    }
+  .fragmaimg {
+    display: flex;
+    width: 100%;
+    max-width: none;
+    gap: 15px;
+    margin: 0;
+  }
 
-    .fragmaimg {
-        display: flex;
-        width: 100%;
-        max-width: none;
-        gap: 15px;
-        margin: 0;
-    }
+  .fragmaimg img {
+    flex: 1 1 0;
+    min-width: 0;
+    width: 0;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+  }
 
-    .fragmaimg img {
-        flex: 1 1 0;
-        min-width: 0;
-        width: 0;
-        aspect-ratio: 1 / 1;
-        object-fit: cover;
-    }
-
-
-    /* ====================================
+  /* ====================================
        OUR INSPIRATION
        TRE KOLONNER PÅ DESKTOP
     ==================================== */
 
-    .inspiration {
-        display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
-        column-gap: 35px;
-        row-gap: 50px;
-        width: 100%;
-        max-width: 1200px;
-        margin: 0 auto;
-        padding: 100px 40px;
-        text-align: center;
-    }
+  .inspiration {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    column-gap: 35px;
+    row-gap: 50px;
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 100px 40px;
+    text-align: center;
+  }
 
-    /* OVERSKRIFTER ØVERST */
+  /* OVERSKRIFTER ØVERST */
 
-    .inspiration > h1,
-    .inspiration > h2,
-    .inspiration > h3 {
-        grid-column: 1 / -1;
-        text-align: center;
-        margin-bottom: 0;
-    }
+  .inspiration > h1,
+  .inspiration > h2,
+  .inspiration > h3 {
+    grid-column: 1 / -1;
+    text-align: center;
+    margin-bottom: 0;
+  }
 
+  /* DE TRE INSPIRATIONSAFSNIT */
 
-    /* DE TRE INSPIRATIONSAFSNIT */
+  .the-man,
+  .the-unknown,
+  .behind-products {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    text-align: left;
+  }
 
-    .the-man,
-    .the-unknown,
-    .behind-products {
-        display: flex;
-        flex-direction: column;
-        align-items: stretch;
-        width: 100%;
-        max-width: none;
-        margin: 0;
-        text-align: left;
-    }
+  /* KVADRATISKE BILLEDER */
 
+  .the-man img,
+  .the-unknown img,
+  .behind-products img {
+    width: 100%;
+    max-width: none;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+    margin-bottom: 20px;
+  }
 
-    /* KVADRATISKE BILLEDER */
+  /* VENSTRESTILLET TEKST */
 
-    .the-man img,
-    .the-unknown img,
-    .behind-products img {
-        width: 100%;
-        max-width: none;
-        aspect-ratio: 1 / 1;
-        object-fit: cover;
-        margin-bottom: 20px;
-    }
-
-
-    /* VENSTRESTILLET TEKST */
-
-    .the-man h3,
-    .the-man p,
-    .the-unknown h3,
-    .the-unknown p,
-    .behind-products h3,
-    .behind-products p {
-        width: 100%;
-        max-width: none;
-        text-align: left;
-    }
+  .the-man h3,
+  .the-man p,
+  .the-unknown h3,
+  .the-unknown p,
+  .behind-products h3,
+  .behind-products p {
+    width: 100%;
+    max-width: none;
+    text-align: left;
+  }
 }
