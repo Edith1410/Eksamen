@@ -1,7 +1,7 @@
 // KATEGORIER
-const endpoint = `https://otucxuzxqwpgtuqcfuwu.supabase.co/rest/v1/Smykker?select=*`;
+const categoriesEndpoint = `https://otucxuzxqwpgtuqcfuwu.supabase.co/rest/v1/Smykker?select=*`;
 
-const options = {
+const categoriesOptions = {
   headers: {
     apikey: "sb_publishable_Q3IigioJZ16-_z7oky92cw_bA0qPTyS",
   },
@@ -10,7 +10,7 @@ const options = {
 const catListeContainer = document.querySelector("#catListeContainer");
 
 if (catListeContainer) {
-  fetch(endpoint, options)
+  fetch(categoriesEndpoint, categoriesOptions)
     .then((response) => {
       if (!response.ok) {
         throw new Error(`Supabase request failed: ${response.status}`);
