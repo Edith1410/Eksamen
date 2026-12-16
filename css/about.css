@@ -55,24 +55,6 @@ p {
 /* ========================================
    STICKY HEADER
 ======================================== */
-
-.main-header {
-  position: sticky;
-  top: 0;
-  width: 100%;
-  z-index: 1000;
-  background-color: #f4f1ee;
-}
-
-.navigation {
-  display: flex;
-  justify-content: space-between;
-  align-items: stretch;
-  width: 100%;
-  min-height: 60px;
-  background-color: #f4f1ee;
-}
-
 .nav-link {
   display: flex;
   justify-content: center;
@@ -102,7 +84,7 @@ p {
   top: 80px; /* Same height as .header */
   z-index: 900;
   width: 100%;
-  background: #faf9f6;
+  background: #f4f1ee;
 }
 
 .navigation {
@@ -111,13 +93,6 @@ p {
   gap: 30px;
   min-height: 60px;
   align-items: center;
-}
-
-/* Prevent anchors from hiding beneath the two headers */
-#founder,
-#fragma,
-#inspiration {
-  scroll-margin-top: 140px;
 }
 
 /* ========================================
@@ -173,7 +148,7 @@ p {
 }
 
 /* ========================================
-   WHAT IS FRAGMA – MOBILE FIRST
+   WHAT IS FRAGMA
 ======================================== */
 
 .whatisfragma {
@@ -293,82 +268,10 @@ p {
 }
 
 /* ========================================
-   TABLET
-======================================== */
-
-@media (min-width: 700px) {
-  /* HEADER */
-
-  .navigation {
-    min-height: 65px;
-  }
-
-  .nav-link {
-    min-height: 65px;
-    font-size: 15px;
-    padding: 10px 15px;
-  }
-
-  #founder,
-  #fragma,
-  #inspiration {
-    scroll-margin-top: 65px;
-  }
-
-  /* TYPOGRAFI */
-
-  h1 {
-    font-size: 32px;
-  }
-
-  h2 {
-    font-size: 24px;
-  }
-
-  /* FOUNDER */
-
-  .aboutus {
-    padding: 80px 30px;
-  }
-
-  .about-images,
-  .fragmaimg {
-    gap: 20px;
-    max-width: 550px;
-  }
-
-  .aboutustekst {
-    padding-top: 80px;
-  }
-
-  /* FRAGMA */
-
-  .whatisfragma {
-    padding: 80px 30px;
-  }
-
-  .fragmaimages {
-    padding-top: 40px;
-  }
-
-  /* INSPIRATION */
-
-  .inspiration {
-    padding: 80px 30px;
-  }
-
-  .the-man,
-  .the-unknown,
-  .behind-products {
-    margin-bottom: 70px;
-  }
-}
-
-/* ========================================
    DESKTOP
 ======================================== */
 
-@media (min-width: 1024px) {
+@media (min-width: 800px) {
   /* HEADER */
 
   .navigation {
@@ -389,7 +292,6 @@ p {
   /* TYPOGRAFI */
 
   h1 {
-    font-size: 36px;
     text-align: center;
   }
 
