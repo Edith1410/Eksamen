@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="../css/general.css" />
     <link rel="stylesheet" href="../css/cart.css" />
+    <link rel="stylesheet" href="../css/shop.css" />
     <!-- <link rel="stylesheet" href="../css/index.css" /> -->
     <title>Document</title>
   </head>
@@ -63,36 +64,17 @@
             <li><a href="../html/about.html">ABOUT</a></li>
           </ul>
         </nav>
-       
       </dialog>
-            <!-- Indkøbskurv -->
-        <button
-          type="button"
-          id="header-cart-toggle"
-          class="header-cart"
-          aria-label="Åbn indkøbskurv"
-        >
-          <svg
-            xmlns="http://www.w3.org/2000/svg"
-            width="21"
-            height="21"
-            viewBox="0 0 24 24"
-            fill="none"
-            stroke="currentColor"
-            stroke-width="1.5"
-            stroke-linecap="round"
-            stroke-linejoin="round"
-            aria-hidden="true"
-          >
-            <circle cx="9" cy="21" r="1"></circle>
-            <circle cx="20" cy="21" r="1"></circle>
-            <path
-              d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
-            ></path>
-          </svg>
+      <!-- Indkøbskurv -->
+      <button type="button" id="header-cart-toggle" class="header-cart" aria-label="Åbn indkøbskurv">
+        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
 
-          <span id="header-cart-count">0</span>
-        </button>
+        <span id="header-cart-count">0</span>
+      </button>
     </header>
     <main>
       <div class="video-container">
@@ -102,19 +84,52 @@
 
         <div class="text-overlay">
           <h2>INTO THE UNKNOWN</h2>
-          <p>This collection is an invitation to feel the unknown, to carry the mystery, and let the echo of the hidden live on.</p>
+          <p>
+            This collection is an invitation to feel the unknown, <br />
+            to carry the mystery, and let the echo of the hidden live on.
+          </p>
         </div>
       </div>
-      <h1>ABOUT THE COLLECTION</h1>
-      <p>The sea holds secrets - shadows moving beneath the surface, and fragments waiting to be discovered. A tribute to the undiscovered, to what is only sensed in reflections and fragments.</p>
-      <p>
-        Through organic lines and textures, a unique jewellery collection has come to live - a balance between rawness and refinement. Surfaces shaped by depth, catch the light and transform through movement. Interconnected elements create a sense of
-        connection - parts of a greater whole, scattered and brought back together.
-      </p>
-      <p>This collection is an invitation to feel the unknown, to carry the mystery, and let the echo of the hidden live on.</p>
-      <h2>ALL COLLECTIONS</h2>
-      <button class="filterBTN">FILTER</button>
-      <a href="collection2.html">NEXT</a>
+
+      <div class="about-collection">
+        <h1>ABOUT THE COLLECTION</h1>
+        <p>The sea holds secrets - shadows moving beneath the surface, and fragments waiting to be discovered. A tribute to the undiscovered, to what is only sensed in reflections and fragments.</p>
+        <p>
+          Through organic lines and textures, a unique jewellery collection has come to live - a balance between rawness and refinement. Surfaces shaped by depth, catch the light and transform through movement. Interconnected elements create a sense
+          of connection - parts of a greater whole, scattered and brought back together.
+        </p>
+        <p>This collection is an invitation to feel the unknown, to carry the mystery, and let the echo of the hidden live on.</p>
+
+        <h2>ALL COLLECTIONS</h2>
+        <div class="collection-sektion">
+          <div>
+            <img src="../img/into-the-unkown.webp" alt=" 2 arme kommer ind fra højre med smykker på og 2 arme kommer in dvra venstre med smykker på " />
+            <p>INTO THE UNKNOWN</p>
+          </div>
+
+          <div>
+            <img class="comming-soon" src="../img/comming-soon2.webp" alt="en dames hænder som i den ene hånd holder en ring, den anden hånd som er længere fremme i billede har ringen på. I venstre side af bilelder ligger ydeligere 2 ringe " />
+            <p>COMMING SOON</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="filter-container">
+        <button class="filter-button" id="filterButton" aria-expanded="false" aria-controls="filterDropdown">FILTER <span id="filterArrow">+</span></button>
+
+        <div class="filter-dropdown" id="filterDropdown">
+          <button class="filter-option" data-category="all">ALL</button>
+
+          <button class="filter-option" data-category="earrings">EARRINGS</button>
+
+          <button class="filter-option" data-category="rings">RINGS</button>
+
+          <button class="filter-option" data-category="necklaces">NECKLACES</button>
+
+          <button class="filter-option" data-category="bracelets">BRACELETS</button>
+        </div>
+      </div>
+      <section class="products"></section>
     </main>
     <footer>
       <div class="help">
@@ -140,7 +155,7 @@
       </div>
     </footer>
     <script src="../forside.js/forside.js"></script>
-     <script src="../js/cart.js"></script>
-     <script src="../js/burger.js"></script>
+    <script src="../js/cart.js"></script>
+    <script src="../js/burger.js"></script>
   </body>
 </html>
