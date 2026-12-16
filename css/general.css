@@ -36,7 +36,7 @@ footer {
   left: 0;
   width: 100%;
   z-index: 1000;
-  background: #faf9f6;
+  background: #f4f1ee;
 }
 
 /* Give page content space below the fixed header */
@@ -619,4 +619,9 @@ body {
     margin: 0 15px 0 0 !important;
     transform: none !important;
   }
+}
+
+/* Keep headers distinct from the page background on all non-home pages. */
+body:not(.home-page) .header {
+  background-color: #f4f1ee !important;
 }
