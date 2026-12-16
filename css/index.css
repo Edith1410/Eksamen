@@ -477,49 +477,127 @@ body {
     white-space: nowrap;
   }
 
-  /* FOOTER computer */
-  footer {
-    background-color: #0b294b;
-    display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
-    padding: 7px;
-    h2,
-    p,
-    a {
-      color: #ffff;
-      margin: 1em;
-    }
-    text-align: center;
-    img {
-      align-self: center;
-    }
-  }
-  footer > .help {
-    grid-column: 1;
-  }
-  footer > .logo {
-    grid-column: 2;
-    grid-row: 1;
-    justify-self: center;
-    align-self: end;
-  }
-  footer > .newsletter {
-    grid-column: 3;
-    grid-row: 1;
-    align-self: end;
-  }
-  input {
-    border-radius: 20px;
-    border: #ffff 1px solid;
-    height: 35px;
-  }
-  #sign-up {
-    background: none;
-    border: none;
-    color: #ffff;
-    cursor: pointer;
-    text-decoration: underline;
-  }
+
+
+/* FOOTER COMPUTER */
+
+footer {
+  background-color: #0b294b;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  grid-template-rows: auto auto;
+  padding: 40px 5% 20px;
+  column-gap: 20px;
+  row-gap: 35px;
+  text-align: left;
+}
+
+/* FÆLLES TYPOGRAFI */
+
+footer h2 {
+  color: #ffff;
+  font-size: 19px;
+  font-weight: 400;
+  text-align: left;
+  margin: 0 0 25px 0;
+  padding: 0;
+}
+
+footer p,
+footer a {
+  color: #ffff;
+  font-size: 14px;
+  text-align: left;
+  margin: 0 0 15px 0;
+}
+
+/* KOLONNE 1 - CUSTOMER SERVICE */
+
+footer > .help {
+  grid-column: 1;
+  grid-row: 1;
+  text-align: left;
+}
+
+footer > .help h2 {
+  margin-left: 0;
+}
+
+footer > .help p {
+  margin-left: 0;
+}
+
+/* KOLONNE 2 - MEDIA */
+
+footer > .media {
+  grid-column: 2;
+  grid-row: 1;
+  text-align: left;
+}
+
+footer > .media h2 {
+  margin-left: 0;
+}
+
+footer > .media a {
+  display: block;
+  width: fit-content;
+}
+
+/* KOLONNE 3 - TOM PLADS */
+
+/* KOLONNE 4 - NEWSLETTER */
+
+footer > .newsletter {
+  grid-column: 4;
+  grid-row: 1;
+  align-self: center;
+  text-align: left;
+}
+
+footer > .newsletter h2,
+footer > .newsletter p {
+  text-align: left;
+}
+
+footer > .newsletter input {
+  border-radius: 20px;
+  border: 1px solid #ffff;
+  height: 35px;
+  margin-left: 0;
+}
+
+/* FRAGMA LOGO - CENTRERET I BUNDEN */
+
+footer > .logo {
+  grid-column: 1 / -1;
+  grid-row: 2;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 100%;
+  margin: 0 auto;
+}
+
+footer > .logo img {
+  display: block;
+  width: 180px;
+  height: auto;
+  margin: 0 auto;
+}
+/* SIGN UP */
+
+#sign-up {
+  background: none;
+  border: none;
+  color: #ffff;
+  cursor: pointer;
+  text-decoration: underline;
+  font-size: 14px;
+}
+
 
   /* HERO */
   .hero {
