@@ -1,16 +1,14 @@
-
 /* KURVEIKON PÅ ALLE SIDER */
 
 .header-cart,
 #header-cart-toggle {
   background: transparent !important;
-  background-color: transparent !important;
   border: none !important;
   box-shadow: none !important;
   outline: none;
   padding: 0;
   cursor: pointer;
-  color: #0B294B;
+  color: #0b294b;
 
   /* Placering helt til højre */
   margin-left: auto;
@@ -29,10 +27,8 @@
 #header-cart-toggle:focus,
 #header-cart-toggle:active {
   background: transparent !important;
-  background-color: transparent !important;
   box-shadow: none !important;
 }
-
 
 /* INDKØBSKURV */
 
@@ -58,7 +54,7 @@
   width: 100%;
   max-width: 440px;
   height: 100vh;
-  background: #FAF9F6;
+  background: #faf9f6;
   z-index: 1000;
   padding: 25px;
   display: flex;
@@ -76,13 +72,13 @@
   display: flex;
   justify-content: space-between;
   align-items: center;
-  border-bottom: 1px solid #0B294B;
+  border-bottom: 1px solid #0b294b;
   padding-bottom: 20px;
 }
 
 .cart-header h2 {
   font-size: 18px;
-  color: #0B294B;
+  color: #0b294b;
   font-weight: 400;
 }
 
@@ -91,7 +87,7 @@
   border: none;
   font-size: 22px;
   cursor: pointer;
-  color: #0B294B;
+  color: #0b294b;
 }
 
 .cart-products {
@@ -106,7 +102,7 @@
   padding-bottom: 20px;
   margin-bottom: 20px;
   border-bottom: 1px solid #ddd;
-  color: #0B294B;
+  color: #0b294b;
 }
 
 .cart-item img {
@@ -134,8 +130,8 @@
 
 .quantity-controls button {
   background: none;
-  border: 1px solid #0B294B;
-  color: #0B294B;
+  border: 1px solid #0b294b;
+  color: #0b294b;
   width: 25px;
   height: 25px;
   cursor: pointer;
@@ -145,16 +141,16 @@
   background: none;
   border: none;
   text-decoration: underline;
-  color: #0B294B;
+  color: #0b294b;
   padding: 0;
   cursor: pointer;
   font-size: 11px;
 }
 
 .cart-footer {
-  border-top: 1px solid #0B294B;
+  border-top: 1px solid #0b294b;
   padding-top: 20px;
-  color: #0B294B;
+  color: #0b294b;
 }
 
 .cart-subtotal {
@@ -166,7 +162,7 @@
 .cart-footer > button {
   width: 100%;
   padding: 15px;
-  background: #0B294B;
+  background: #0b294b;
   color: white;
   border: none;
   cursor: pointer;
@@ -184,19 +180,19 @@
 .empty-cart {
   text-align: center;
   padding: 40px 0;
-  color: #0B294B;
+  color: #0b294b;
 }
 
-@media (min-width: 600px) {
+/* Kurvens bredte på computer */
+@media (min-width: 800px) {
   .cart-drawer {
     padding: 30px;
   }
 }
 
-
 /* HEADER PÅ MOBIL */
 
-@media (max-width: 767px) {
+@media (max-width: 800px) {
   .header {
     display: flex;
     align-items: center;
