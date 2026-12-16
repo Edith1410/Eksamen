@@ -583,13 +583,25 @@ body {
 
 @media (max-width: 800px) {
   .header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    height: 70px !important;
     display: flex !important;
     justify-content: flex-start !important;
     align-items: center !important;
   }
 
-  .header > .logo {
+  .header > a {
+    display: flex;
+    align-items: center;
     margin-right: auto !important;
+  }
+
+  .header > a > .logo,
+  .header > .logo {
+    width: 120px;
+    height: auto;
   }
 
   /* KURV – først */

@@ -750,3 +750,68 @@ body {
     transform: none !important;
   }
 }
+
+/* FÆLLES HEADER – BESKYTTET MOD ÆLDRE LOKALE REGLER */
+
+@media (max-width: 800px) {
+  .header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 70px !important;
+    display: flex !important;
+    justify-content: flex-start !important;
+    align-items: center !important;
+  }
+
+  .header > a {
+    display: flex;
+    align-items: center;
+    margin-right: auto !important;
+  }
+
+  .header > a > .logo,
+  .header > .logo {
+    display: block;
+    width: 120px;
+    height: auto;
+  }
+
+  .header > #header-cart-toggle {
+    order: 2 !important;
+    position: static !important;
+    margin: 0 5px 0 0 !important;
+  }
+
+  .header > .menu-button {
+    order: 3 !important;
+    position: static !important;
+    margin: 0 15px 0 0 !important;
+  }
+}
+
+@media (min-width: 800px) {
+  .header {
+    position: fixed !important;
+    top: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 80px !important;
+    display: grid !important;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+  }
+
+  .header > a {
+    grid-column: 1;
+    justify-self: start;
+  }
+
+  .header > a > .logo,
+  .header > .logo {
+    display: block;
+    width: 250px;
+    height: auto;
+  }
+}
