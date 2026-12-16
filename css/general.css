@@ -88,6 +88,16 @@ body {
       align-self: center;
     }
   }
+  footer > .logo {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    margin-top: 1em;
+  }
+  footer > .logo img {
+    width: 120px;
+    height: auto;
+  }
   input {
     border-radius: 20px;
     border: #ffff 1px solid;
@@ -260,6 +270,20 @@ body {
       align-self: center;
     }
   }
+  footer > .help {
+    grid-column: 1;
+  }
+  footer > .logo {
+    grid-column: 2;
+    grid-row: 1;
+    justify-self: center;
+    align-self: end;
+  }
+  footer > .newsletter {
+    grid-column: 3;
+    grid-row: 1;
+    align-self: end;
+  }
   input {
     border-radius: 20px;
     border: #ffff 1px solid;
@@ -407,23 +431,23 @@ body {
    Mere specifikke regler kan tilsidesætte den generelle knapstyling ovenfor. */
 #cart-section button,
 #cart-section .button {
-    font-family: inherit;
-    font-size: 12px;
-    letter-spacing: 1.5px;
-    text-transform: uppercase; /* Viser knappeteksten med store bogstaver. */
-    padding: 12px 24px;
-    border: 1px solid var(--color-black);
-    background: transparent;
-    color: var(--color-black);
-    cursor: pointer;
-    transition: all 0.3s ease; /* Gør ændringer i styling glidende over 0,3 sekunder. */
+  font-family: inherit;
+  font-size: 12px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase; /* Viser knappeteksten med store bogstaver. */
+  padding: 12px 24px;
+  border: 1px solid var(--color-black);
+  background: transparent;
+  color: var(--color-black);
+  cursor: pointer;
+  transition: all 0.3s ease; /* Gør ændringer i styling glidende over 0,3 sekunder. */
 }
 
 /* Hover-effekt på knapper i indkøbskurven. */
 #cart-section button:hover,
 #cart-section .button:hover {
-    background: var(--color-black);
-    color: var(--color-white);
+  background: var(--color-black);
+  color: var(--color-white);
 }
 
 /* MOBIL – FÆLLES HEADER PÅ ALLE SIDER */
