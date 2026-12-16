@@ -1,6 +1,4 @@
-
-const endpoint =
-  "https://otucxuzxqwpgtuqcfuwu.supabase.co/rest/v1/Smykker?select=*";
+const endpoint = "https://otucxuzxqwpgtuqcfuwu.supabase.co/rest/v1/Smykker?select=*";
 
 const options = {
   headers: {
@@ -37,9 +35,7 @@ async function getProducts(selectedType = "all") {
 
     // FILTRERING EFTER PRODUKTTYPE
     if (selectedType !== "all") {
-      filteredEndpoint += `&type=eq.${encodeURIComponent(
-        selectedType.toUpperCase()
-      )}`;
+      filteredEndpoint += `&type=eq.${encodeURIComponent(selectedType.toUpperCase())}`;
     }
 
     const response = await fetch(filteredEndpoint, options);
@@ -67,10 +63,9 @@ async function getProducts(selectedType = "all") {
               </div>
             </article>
           </a>
-        `
+        `,
       )
       .join("");
-
   } catch (error) {
     console.error("Error loading products:", error);
     productsContainer.innerHTML = "<p>Could not load products.</p>";
@@ -104,5 +99,6 @@ filterOptions.forEach((option) => {
   });
 });
 
-// HENT ALLE PRODUKTER, NÅR SIDEN ÅBNER
-getProducts();
+// HENT PRODUKTER EFTER KATEGORI, HVIS DEN ER VALGT FRA FORSIDEN
+const requestedType = new URLSearchParams(window.location.search).get("type") || "all";
+getProducts(requestedType);
