@@ -213,3 +213,11 @@
     margin: 0 15px 0 0;
   }
 }
+
+#checkout-button {
+  transition: opacity 0.2s ease;
+}
+
+#checkout-button:hover {
+  opacity: 0.85;
+}
