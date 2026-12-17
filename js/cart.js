@@ -1,4 +1,3 @@
-
 const CART_KEY = "fragma-cart";
 
 // Hent kurven fra localStorage
@@ -20,9 +19,7 @@ function saveCart(cart) {
 function addToCart(product) {
   const cart = getCart();
 
-  const existingProduct = cart.find(
-    (item) => String(item.id) === String(product.id)
-  );
+  const existingProduct = cart.find((item) => String(item.id) === String(product.id));
 
   if (existingProduct) {
     existingProduct.quantity += 1;
@@ -32,7 +29,7 @@ function addToCart(product) {
       name: product.product_name,
       price: Number(product.price),
       image: product.image_url,
-      quantity: 1
+      quantity: 1,
     });
   }
 
@@ -42,9 +39,7 @@ function addToCart(product) {
 
 // Fjern et produkt
 function removeFromCart(id) {
-  const cart = getCart().filter(
-    (item) => String(item.id) !== String(id)
-  );
+  const cart = getCart().filter((item) => String(item.id) !== String(id));
 
   saveCart(cart);
 }
@@ -53,9 +48,7 @@ function removeFromCart(id) {
 function changeQuantity(id, amount) {
   const cart = getCart();
 
-  const product = cart.find(
-    (item) => String(item.id) === String(id)
-  );
+  const product = cart.find((item) => String(item.id) === String(id));
 
   if (!product) return;
 
@@ -70,25 +63,21 @@ function changeQuantity(id, amount) {
 
 // Beregn samlet antal varer
 function getTotalItems() {
-  return getCart().reduce(
-    (total, item) => total + item.quantity,
-    0
-  );
+  return getCart().reduce((total, item) => total + item.quantity, 0);
 }
 
 // Beregn samlet pris
 function getTotalPrice() {
-  return getCart().reduce(
-    (total, item) => total + item.price * item.quantity,
-    0
-  );
+  return getCart().reduce((total, item) => total + item.price * item.quantity, 0);
 }
 
 // Opret kurvens HTML
 function createCart() {
   if (document.querySelector("#cart-drawer")) return;
 
-  document.body.insertAdjacentHTML("beforeend", `
+  document.body.insertAdjacentHTML(
+    "beforeend",
+    `
     <div class="cart-overlay" id="cart-overlay"></div>
 
     <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart">
@@ -110,14 +99,15 @@ function createCart() {
         <button id="checkout-button">CONTINUE</button>
       </div>
     </aside>
-  `);
+  `,
+  );
 
   document.querySelector("#close-cart").addEventListener("click", closeCart);
   document.querySelector("#cart-overlay").addEventListener("click", closeCart);
 
   // SEND KUNDEN TIL CHECKOUT
   document.querySelector("#checkout-button").addEventListener("click", () => {
-    window.location.href = "checkout.html";
+    window.location.href = "../html/checkout.html";
   });
 
   updateCart();
@@ -157,7 +147,9 @@ function updateCart() {
   if (cart.length === 0) {
     productsContainer.innerHTML = "<p class='empty-cart'>Your bag is empty.</p>";
   } else {
-    productsContainer.innerHTML = cart.map((item) => `
+    productsContainer.innerHTML = cart
+      .map(
+        (item) => `
       <article class="cart-item">
         <img src="../img/produkter/${item.image}" alt="${item.name}">
 
@@ -176,7 +168,9 @@ function updateCart() {
           </button>
         </div>
       </article>
-    `).join("");
+    `,
+      )
+      .join("");
   }
 
   const subtotal = document.querySelector("#cart-subtotal");

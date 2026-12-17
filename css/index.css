@@ -5,6 +5,17 @@ body {
   font-family: Arial, Helvetica, sans-serif;
 }
 
+.explore,
+.Read-more {
+  cursor: pointer;
+  transition: opacity 0.2s ease;
+}
+
+.explore:hover,
+.Read-more:hover {
+  opacity: 0.85;
+}
+
 /* MOBIL */
 @media (max-width: 800px) {
   /* TYPOGRAFI */
@@ -23,6 +34,7 @@ body {
     color: white;
     border: none;
     padding: 10px;
+    cursor: pointer;
   }
 
   .Read-more {
