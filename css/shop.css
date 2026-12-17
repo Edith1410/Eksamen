@@ -62,6 +62,9 @@ img {
   .about-collection {
     margin: 20px;
   }
+  .about-collection p {
+    text-align: center;
+  }
 
   /* BILLEDE SEKTION */
   .collection-sektion {
