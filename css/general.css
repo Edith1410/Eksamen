@@ -625,3 +625,10 @@ body {
 body:not(.home-page) .header {
   background-color: #f4f1ee !important;
 }
+
+/* Dropdown baggrund på alle sider undtagen forsiden */
+@media (min-width: 800px) {
+  body:not(.home-page) .shop-submenu {
+    background-color: #f4f1ee;
+  }
+}
