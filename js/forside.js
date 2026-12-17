@@ -36,7 +36,7 @@ function visData(products) {
   categories.forEach((product, type) => {
     const link = document.createElement("a");
     link.className = "category-card";
-    link.href = `html/shop.html?type=${encodeURIComponent(type)}`;
+    link.href = `shop.html?type=${encodeURIComponent(type)}`;
 
     if (product.image_url) {
       const image = document.createElement("img");

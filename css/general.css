@@ -149,6 +149,7 @@ body {
     img {
       align-self: center;
     }
+    padding-block: 2rem;
   }
   footer > .logo {
     display: flex;
