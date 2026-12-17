@@ -160,3 +160,11 @@ img {
     opacity: 15%;
   }
 }
+
+.filter-button {
+  transition: opacity 0.2s ease;
+}
+
+.filter-button:hover {
+  opacity: 0.85;
+}
