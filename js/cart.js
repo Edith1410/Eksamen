@@ -107,7 +107,7 @@ function createCart() {
 
   // SEND KUNDEN TIL CHECKOUT
   document.querySelector("#checkout-button").addEventListener("click", () => {
-    window.location.href = "../html/checkout.html";
+    window.location.href = "checkout.html";
   });
 
   updateCart();
