@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="favicon-3/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon-3/favicon.svg" />
+    <link rel="shortcut icon" href="../favicon-3/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon-3/apple-touch-icon.png" />
+    <link rel="manifest" href="../favicon-3/site.webmanifest" />
+    <link rel="stylesheet" href="css/about.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/cart.css" />
+    <link rel="stylesheet" href="css/index.css" />
+    <title>About</title>
+  </head>
+
+  <body>
+    <header class="header">
+      <a href="index.html"> <img class="logo" src="billeder.forside/Logo-u.-baggrund-navy-kopi.webp" alt="FRAGMA i navy blåt logo " /></a>
+
+      <button class="menu-button" aria-controls="menu-dialog">
+        ☰
+        <span class="sr-only">Åbn menu</span
+        ><!-- kun til skærmlæsere -->
+      </button>
+      <dialog id="menu-dialog" class="menu">
+        <button class="close-button">✕</button>
+        <nav>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+
+            <li class="shop-menu">
+              <!-- SHOP link til desktop -->
+              <a href="shop.html" class="shop-desktop"> SHOP </a>
+
+              <!-- SHOP knap til mobil -->
+              <button class="shop-toggle" aria-expanded="false" aria-controls="shop-submenu">
+                SHOP
+                <span class="shop-arrow">⌄</span>
+              </button>
+
+              <!-- Undermenu -->
+              <ul class="shop-submenu" id="shop-submenu">
+                <li><a href="shop.html">ALL PRODUCTS</a></li>
+                <li><a href="shop.html#rings">RINGS</a></li>
+                <li><a href="shop.html#earrings">EARRINGS</a></li>
+                <li><a href="shop.html#bracelet">BRACELET</a></li>
+                <li><a href="shop.html#necklace">NECKLACE</a></li>
+              </ul>
+            </li>
+
+            <li class="shop-menu">
+              <!-- Shop knap til desktop -->
+              <a href="collection.html" class="shop-desktop">COLLECTIONS</a>
+
+              <!-- Shop knap til mobil -->
+              <button class="shop-toggle" aria-expanded="false" aria-controls="collection-submenu">
+                COLLECTIONS
+                <span class="shop-arrow">⌄</span>
+              </button>
+
+              <!-- Undermenu -->
+              <ul class="shop-submenu" id="collection-submenu">
+                <li><a href="collection.html">INTO THE UNKOWN</a></li>
+                <li><a href="">COMMING SOON</a></li>
+              </ul>
+            </li>
+
+            <li><a href="about.html">ABOUT</a></li>
+          </ul>
+        </nav>
+      </dialog>
+      <!-- Indkøbskurv -->
+      <button type="button" id="header-cart-toggle" class="header-cart" aria-label="Åbn indkøbskurv">
+        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+
+        <span id="header-cart-count">0</span>
+      </button>
+    </header>
+
+    <!-- HEADER / NAVIGATION -->
+    <div class="main-header">
+      <nav class="navigation">
+        <a href="#founder" class="nav-link active"> FOUNDER </a>
+
+        <a href="#fragma" class="nav-link"> FRAGMA </a>
+
+        <a href="#inspiration" class="nav-link"> OUR INSPIRATION </a>
+      </nav>
+    </div>
+
+    <main>
+      <!-- FOUNDER SECTION -->
+      <section class="aboutus" id="founder">
+        <h1>WHO ARE WE</h1>
+
+        <div class="about-images">
+          <img src="img/nanna.webp" alt="Nanna" />
+          <img src="img/clara.webp" alt="Clara" />
+          <img src="img/carla.webp" alt="Carla" />
+        </div>
+
+        <div class="aboutustekst">
+          <h2>ABOUT US</h2>
+
+          <p>
+            We are three passionate women who share a deep love for jewellery, creativity and craftsmanship. Each of us brings a unique background and set of skills that together shape the identity of Fragma. Our differences are our strength, and
+            through collaboration we create designs with meaning and character.
+          </p>
+          <p>At Fragma we believe that jewellery is a powerful way to express who you are. It tells stories, creates connections and adds presence.</p>
+
+          <p>Our collections are inspired by contrasts and balance. They are made for those who appreciate thoughtful design and strong aesthetics.</p>
+          <p>Fragma is a meeting place for fragments - ideas, materials and people - drawn together to explore what lies beneath the surface</p>
+        </div>
+      </section>
+
+      <h1>WHAT IS FRAGMA</h1>
+
+      <section class="whatisfragma" id="fragma">
+        <div class="whatisfragma1">
+          <h2>FRAGMA</h2>
+
+          <p>The sea holds secrets – shadows moving beneath the surface, and fragments waiting to be discovered. Fragma is a tribute to the undiscovered, to what is only sensed in reflections and fragments.</p>
+          <p>Through organic lines and textures, a unique jewellery collection has come to life – a balance between rawness and refinement. Surfaces shaped by depth catch the light and transform through movement.</p>
+          <p>Interconnected elements create a sense of connection – parts of a greater whole, scattered and brought back together. Fragma is an invitation to feel the unknown, to carry the mystery, and let the echo of the hidden live on.</p>
+        </div>
+
+        <div class="fragmaimages">
+          <div class="fragmaimg">
+            <img src="img/ringe.webp" alt="Rings" />
+            <img src="img/hoops.webp" alt="Hoops" />
+            <img src="img/smykker.webp" alt="Bracelet and necklace" />
+          </div>
+        </div>
+      </section>
+
+      <section class="fragma-video">
+        <h2>OUR PROCESS</h2>
+        <video autoplay muted loop playsinline>
+          <source src="img/fragmavideo.mp4" type="video/mp4" />
+        </video>
+      </section>
+
+      <!-- INSPIRATION SECTION -->
+      <section class="inspiration" id="inspiration">
+        <h1>OUR INSPIRATION</h1>
+
+        <h2>Our brand and collections are inspired by the explorer</h2>
+
+        <h3>Jacques Cousteau</h3>
+
+        <!-- THE MAN -->
+        <div class="the-man">
+          <img src="img/inspiration1.webp" alt="Jacques Cousteau" />
+
+          <h3>THE MAN BEHIND THE IDEA</h3>
+
+          <p>At the heart of FRAGMA stands a figure of deep fascination: A pioneer, an explorer, and a dream of the deep.</p>
+
+          <p>Jacques Cousteau didn´t just dive into the sea, he dove Into The Unkown. Into silence, depth, and endless possibility.</p>
+
+          <p>FRAGMA is a tribute to that spirit. Inspired by Cousteau´s underwater journeys, each piece in the Into the Unknown collection reflects a fragment - a glimpse of something hidden.</p>
+        </div>
+
+        <!-- FEEL THE UNKNOWN -->
+        <div class="the-unknown">
+          <img src="img/inspiration2.webp" alt="The ocean" />
+
+          <h3>FEEL THE UNKNOWN</h3>
+
+          <p>Surfaces shaped by depth the light and transform through movement. Interconnected elements create a sense of connection - Parts of a greater whole, scattered and brought back together.</p>
+
+          <p>FRAGMA is an invitation to feel the unknown, to carry the mystery, and let the echo of the hidden live on.</p>
+        </div>
+
+        <!-- BEHIND THE PRODUCTS -->
+        <div class="behind-products">
+          <img src="img/inspiration3.webp" alt="Jewellery production" />
+
+          <h3>BEHIND THE PRODUCTS</h3>
+
+          <p>Through organic lines and textures, a unique jewellery collection has come to life - a balance between rawness and refinement.</p>
+
+          <p>Materials are layered to create depth and tactile contrast. Every angle is designed to capture and reflect movement. Crafted in 925 sterling silver with a focus on lasting quality and conscious production.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="help">
+        <h2>CUSTOMER SERVICE</h2>
+        <p>RETURNS</p>
+        <p>COMPLAINTS</p>
+        <p>SIZE GUIDE</p>
+        <p>CARE GUIDE</p>
+        <p>CONTACT</p>
+      </div>
+
+      <div class="media">
+        <h2>MEDIA</h2>
+        <a target="_blank" href="https://www.tiktok.com/@fragmakbh">TIK TOK</a>
+        <a target="_blank" href="https://www.instagram.com/fragmacph/">INSTAGRAM</a>
+      </div>
+
+      <div class="logo">
+        <img class="logoW" src="img/white-logo.webp" alt="FRAGMA" />
+      </div>
+
+      <form class="newsletter">
+        <h2>STAY IN TOUCH</h2>
+        <p>Sign up with your e-mail and stay in touch.</p>
+        <input type="email" />
+        <button id="sign-up" type="submit">SIGN UP</button>
+      </form>
+    </footer>
+
+    <!-- JAVASCRIPT -->
+    <script src="js/about.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="forside.js/forside.js"></script>
+    <script src="js/burger.js"></script>
+  </body>
+</html>

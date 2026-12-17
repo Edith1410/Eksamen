@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/png" href="favicon-3/favicon-96x96.png" sizes="96x96" />
+    <link rel="icon" type="image/svg+xml" href="favicon-3/favicon.svg" />
+    <link rel="shortcut icon" href="favicon-3/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon-3/apple-touch-icon.png" />
+    <link rel="manifest" href="favicon-3/site.webmanifest" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/shop.css" />
+    <link rel="stylesheet" href="css/index.css" />
+
+    <link rel="stylesheet" href="css/cart.css" />
+    <title>shop</title>
+  </head>
+  <body>
+    <header class="header">
+      <a href="index.html"> <img class="logo" src="billeder.forside/Logo-u.-baggrund-navy-kopi.webp" alt="FRAGMA i navy blåt logo" /></a>
+
+      <button class="menu-button" aria-controls="menu-dialog">
+        ☰
+        <span class="sr-only">Åbn menu</span
+        ><!-- kun til skærmlæsere -->
+      </button>
+      <dialog id="menu-dialog" class="menu">
+        <button class="close-button">✕</button>
+        <nav>
+          <ul>
+            <li><a href="index.html">HOME</a></li>
+
+            <li class="shop-menu">
+              <!-- SHOP link til desktop -->
+              <a href="shop.html" class="shop-desktop"> SHOP </a>
+
+              <!-- SHOP knap til mobil -->
+              <button class="shop-toggle" aria-expanded="false" aria-controls="shop-submenu">
+                SHOP
+                <span class="shop-arrow">⌄</span>
+              </button>
+
+              <!-- Undermenu -->
+              <ul class="shop-submenu" id="shop-submenu">
+                <li><a href="shop.html">ALL PRODUCTS</a></li>
+                <li><a href="shop.html#rings">RINGS</a></li>
+                <li><a href="shop.html#earrings">EARRINGS</a></li>
+                <li><a href="shop.html#bracelet">BRACELET</a></li>
+                <li><a href="shop.html#necklace">NECKLACE</a></li>
+              </ul>
+            </li>
+
+            <li class="shop-menu">
+              <!-- Shop knap til desktop -->
+              <a href="collection.html" class="shop-desktop">COLLECTIONS</a>
+
+              <!-- Shop knap til mobil -->
+              <button class="shop-toggle" aria-expanded="false" aria-controls="collection-submenu">
+                COLLECTIONS
+                <span class="shop-arrow">⌄</span>
+              </button>
+
+              <!-- Undermenu -->
+              <ul class="shop-submenu" id="collection-submenu">
+                <li><a href="collection.html">INTO THE UNKOWN</a></li>
+                <li><a href="">COMMING SOON</a></li>
+              </ul>
+            </li>
+
+            <li><a href="about.html">ABOUT</a></li>
+          </ul>
+        </nav>
+      </dialog>
+
+      <!-- Indkøbskurv -->
+      <button type="button" id="header-cart-toggle" class="header-cart" aria-label="Åbn indkøbskurv">
+        <svg xmlns="http://www.w3.org/2000/svg" width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="9" cy="21" r="1"></circle>
+          <circle cx="20" cy="21" r="1"></circle>
+          <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+        </svg>
+
+        <span id="header-cart-count">0</span>
+      </button>
+    </header>
+    <main>
+      <img src="img/shop-hero_result.webp" alt="Dame med smykker" />
+      <div class="filter-container">
+        <button class="filter-button" id="filterButton" aria-expanded="false" aria-controls="filterDropdown">FILTER <span id="filterArrow">+</span></button>
+
+        <div class="filter-dropdown" id="filterDropdown">
+          <button class="filter-option" data-category="all">ALL</button>
+
+          <button class="filter-option" data-category="earrings">EARRINGS</button>
+
+          <button class="filter-option" data-category="rings">RINGS</button>
+
+          <button class="filter-option" data-category="necklaces">NECKLACES</button>
+
+          <button class="filter-option" data-category="bracelets">BRACELETS</button>
+        </div>
+      </div>
+      <section class="products"></section>
+    </main>
+    <footer>
+      <div class="help">
+        <h2>CUSTOMER SERVICE</h2>
+        <p>RETURNS</p>
+        <p>COMPLAINTS</p>
+        <p>SIZE GUIDE</p>
+        <p>CARE GUIDE</p>
+        <p>CONTACT</p>
+      </div>
+
+      <div class="media">
+        <h2>MEDIA</h2>
+        <a target="_blank" href="https://www.tiktok.com/@fragmakbh">TIK TOK</a>
+        <a target="_blank" href="https://www.instagram.com/fragmacph/">INSTAGRAM</a>
+      </div>
+
+      <div class="logo">
+        <img class="logoW" src="img/white-logo.webp" alt="FRAGMA" />
+      </div>
+
+      <form class="newsletter">
+        <h2>STAY IN TOUCH</h2>
+        <p>Sign up with your e-mail and stay in touch.</p>
+        <input type="email" />
+        <button id="sign-up" type="submit">SIGN UP</button>
+      </form>
+    </footer>
+    <script src="js/shop.js"></script>
+    <script src="js/forside.js"></script>
+    <script src="js/cart.js"></script>
+    <script src="js/burger.js"></script>
+  </body>
+</html>
